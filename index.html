@@ -22,124 +22,341 @@
         </a>
         <nav aria-label="Main navigation">
           <a href="#home">Home</a>
-          <!-- Add Projects and Contact links when their content is ready. -->
+          <!-- <a href="#projects">Projects</a> -->
           <a href="#about">About</a>
+          <!-- <a href="#contact">Contact</a> -->
         </nav>
       </div>
     </header>
 
     <main id="main-content" tabindex="-1">
-      <section class="hero" id="home" aria-labelledby="intro-title">
-        <!-- Original meadow: layered green ground, short grass marks and tiny flowers. -->
-        <svg class="meadow" viewBox="0 0 1440 560" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-          <defs>
-            <pattern id="grass-texture" width="112" height="78" patternUnits="userSpaceOnUse">
-              <path class="grass-light" d="M8 20q5-8 14-12M51 49q5-11 15-17M88 18l10-9M17 73l12-15M87 66q4-9 12-13"/>
-              <path class="grass-dark" d="M31 27l7-12M76 43q3-8 10-13M40 72l7-10M103 39l5-8"/>
-              <path class="grass-glint" d="M4 48l5-7M64 15l5-6M65 69l7-8"/>
-            </pattern>
-            <clipPath id="meadow-boundary">
-              <path d="M0 490c194-38 367 30 555-5 184-34 269-210 451-242 176-32 284 48 434-44v361H0Z"/>
-            </clipPath>
-            <g id="meadow-flower">
-              <path d="M0 9q2-6 0-12" class="wildflower-stem"/>
-              <path d="M0-3c-9 3-10-6-4-7-3-7 6-10 8-3 7-3 10 5 3 7 3 7-5 10-7 3Z"/>
-              <circle class="wildflower-center" cx="1" cy="-6" r="1.7"/>
+      <section id="home" aria-labelledby="intro-title">
+        <div class="hero">
+          <!-- Original meadow: layered green ground, short grass marks and tiny flowers. -->
+          <svg class="meadow" viewBox="0 0 1440 560" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <defs>
+              <pattern id="grass-texture" width="112" height="78" patternUnits="userSpaceOnUse">
+                <path class="grass-light" d="M8 20q5-8 14-12M51 49q5-11 15-17M88 18l10-9M17 73l12-15M87 66q4-9 12-13"/>
+                <path class="grass-dark" d="M31 27l7-12M76 43q3-8 10-13M40 72l7-10M103 39l5-8"/>
+                <path class="grass-glint" d="M4 48l5-7M64 15l5-6M65 69l7-8"/>
+              </pattern>
+              <clipPath id="meadow-boundary">
+                <path d="M0 490c194-38 367 30 555-5 184-34 269-210 451-242 176-32 284 48 434-44v361H0Z"/>
+              </clipPath>
+              <g id="meadow-flower">
+                <path d="M0 9q2-6 0-12" class="wildflower-stem"/>
+                <path d="M0-3c-9 3-10-6-4-7-3-7 6-10 8-3 7-3 10 5 3 7 3 7-5 10-7 3Z"/>
+                <circle class="wildflower-center" cx="1" cy="-6" r="1.7"/>
+              </g>
+            </defs>
+            <path class="meadow-distant" d="M650 530c103-111 181-311 374-332 175-20 275 55 416-36v398H650Z"/>
+            <path class="meadow-base" d="M0 490c194-38 367 30 555-5 184-34 269-210 451-242 176-32 284 48 434-44v361H0Z"/>
+            <path class="meadow-shade" d="M0 524c253-55 377 42 602-4s355-162 532-141 209 8 306-40v221H0Z"/>
+            <path class="meadow-sweep" d="M830 443c166-107 338-78 518-159M935 486c145-65 270-63 416-123M22 516c135-22 234 8 335 4"/>
+            <g clip-path="url(#meadow-boundary)">
+              <rect class="meadow-texture" width="1440" height="560" fill="url(#grass-texture)"/>
             </g>
-          </defs>
-          <path class="meadow-distant" d="M650 530c103-111 181-311 374-332 175-20 275 55 416-36v398H650Z"/>
-          <path class="meadow-base" d="M0 490c194-38 367 30 555-5 184-34 269-210 451-242 176-32 284 48 434-44v361H0Z"/>
-          <path class="meadow-shade" d="M0 524c253-55 377 42 602-4s355-162 532-141 209 8 306-40v221H0Z"/>
-          <path class="meadow-sweep" d="M830 443c166-107 338-78 518-159M935 486c145-65 270-63 416-123M22 516c135-22 234 8 335 4"/>
-          <g clip-path="url(#meadow-boundary)">
-            <rect class="meadow-texture" width="1440" height="560" fill="url(#grass-texture)"/>
-          </g>
-          <g class="wildflowers wildflowers-cream">
-            <use href="#meadow-flower" x="1010" y="301"/>
-            <use href="#meadow-flower" x="1190" y="417"/>
-            <use href="#meadow-flower" x="1350" y="281"/>
-            <use href="#meadow-flower" x="903" y="477"/>
-          </g>
-          <g class="wildflowers wildflowers-pink">
-            <use href="#meadow-flower" x="1070" y="376"/>
-            <use href="#meadow-flower" x="1280" y="466"/>
-          </g>
-          <g class="wildflowers wildflowers-red">
-            <use href="#meadow-flower" x="1135" y="452"/>
-          </g>
-        </svg>
-        <svg class="meadow-clouds" viewBox="0 0 400 150" fill="none" aria-hidden="true" focusable="false">
-          <g class="cloud cloud-near">
-            <path d="M28 76c-13-2-16-17-5-24 3-3 8-4 12-3-1-15 12-27 27-23 7-21 38-20 46 1 17-7 36 5 34 22 23-6 42 7 39 23-37 5-103 9-153 4Z"/>
-            <path class="cloud-brush" d="M39 66q46 7 105-3M58 48q21 4 39 0"/>
-          </g>
-          <g class="cloud cloud-far">
-            <path d="M246 117c-13-6-8-24 7-23 0-15 20-23 30-11 13-20 41-13 42 9 17-7 36 4 35 18-30 9-77 12-114 7Z"/>
-            <path class="cloud-brush" d="M268 107q31 3 58-2"/>
-          </g>
-        </svg>
-        <div class="page-width hero-inner">
-          <div class="hero-copy">
-            <h1 id="intro-title">Joyce</h1>
-            <p class="hero-role">GIS developer and researcher</p>
-            <p class="hero-description">I bring 3 years of industry experience in building asset management and 4 years of research experience in public health, environmental research and GIS education.</p>
-            <div class="hero-actions">
-              <!-- Add the prominent Download CV link only after a public CV is supplied. -->
-              <a class="button-secondary" href="#about">About me <span aria-hidden="true">↘</span></a>
+            <g class="wildflowers wildflowers-cream">
+              <use href="#meadow-flower" x="1010" y="301"/>
+              <use href="#meadow-flower" x="1190" y="417"/>
+              <use href="#meadow-flower" x="1350" y="281"/>
+              <use href="#meadow-flower" x="903" y="477"/>
+            </g>
+            <g class="wildflowers wildflowers-pink">
+              <use href="#meadow-flower" x="1070" y="376"/>
+              <use href="#meadow-flower" x="1280" y="466"/>
+            </g>
+            <g class="wildflowers wildflowers-red">
+              <use href="#meadow-flower" x="1135" y="452"/>
+            </g>
+          </svg>
+          <svg class="meadow-clouds" viewBox="0 0 400 150" fill="none" aria-hidden="true" focusable="false">
+            <g class="cloud cloud-near">
+              <path d="M28 76c-13-2-16-17-5-24 3-3 8-4 12-3-1-15 12-27 27-23 7-21 38-20 46 1 17-7 36 5 34 22 23-6 42 7 39 23-37 5-103 9-153 4Z"/>
+              <path class="cloud-brush" d="M39 66q46 7 105-3M58 48q21 4 39 0"/>
+            </g>
+            <g class="cloud cloud-far">
+              <path d="M246 117c-13-6-8-24 7-23 0-15 20-23 30-11 13-20 41-13 42 9 17-7 36 4 35 18-30 9-77 12-114 7Z"/>
+              <path class="cloud-brush" d="M268 107q31 3 58-2"/>
+            </g>
+          </svg>
+          <div class="page-width hero-inner">
+            <div class="hero-copy">
+              <h1 id="intro-title">Joyce</h1>
+              <p class="hero-role">GIS developer and researcher</p>
+              <p class="hero-description">I bring 3 years of industry experience in building asset management and 4 years of research experience in public health, environmental research and GIS education.</p>
+              <div class="hero-actions">
+                <!-- TODO CV -->
+                <!-- <a class="button-primary" href="assets/cv.pdf" download>Download CV</a> -->
+                <a class="button-secondary" href="#about">About me <span aria-hidden="true">↘</span></a>
+              </div>
+            </div>
+
+          </div>
+          <svg class="garden-transition" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path class="transition-underpainting" d="M0 30C133 64 229 7 390 24s214 39 367 14S997 4 1138 25s218 25 302-8v55H0Z"/>
+            <path class="transition-paper" d="M0 44c137 28 244-18 391-9s235 34 382 12S1019 25 1152 38s213 16 288-7v41H0Z"/>
+          </svg>
+        </div>
+        <div class="summary section-space">
+          <svg class="about-edge" viewBox="0 0 140 360" fill="none" aria-hidden="true" focusable="false">
+            <g class="edge-stems">
+              <path d="M-15 358c62-87 54-185 112-302M19 281c31-25 61-35 91-39M44 205c-24-23-40-48-43-78M70 125c27-15 45-33 53-62"/>
+            </g>
+            <g class="edge-leaves">
+              <path d="M35 255c-36-11-46-34-42-63 31 11 46 32 42 63ZM46 220c7-34 27-51 60-53-11 32-28 49-60 53ZM58 165c-26-15-32-37-22-61 23 16 30 36 22 61ZM82 96c-9-28-1-50 22-64 7 27 0 48-22 64ZM15 317c21-32 46-44 74-35-17 29-43 41-74 35Z"/>
+            </g>
+          </svg>
+          <div class="page-width summary-layout">
+            <p class="about-introduction">I’m seeking to apply my technical and research expertise to build <em>useful, usable and reliable</em> geospatial products.</p>
+            <div>
+              <dl class="experience-list">
+                <div class="experience-row">
+                  <dt>Spatial analysis</dt>
+                  <dd>Developing and optimizing spatial analysis workflows.</dd>
+                </div>
+                <div class="experience-row">
+                  <dt>Web GIS</dt>
+                  <dd>Experience across the software development lifecycle of interactive Web GIS applications.</dd>
+                </div>
+                <div class="experience-row">
+                  <dt>UX research</dt>
+                  <dd>Conducting user experience research to improve application functionality and usability.</dd>
+                </div>
+              </dl>
+              <p class="personal-note"><span class="small-flower" aria-hidden="true">✳</span> I love nature and forests, and I enjoy hiking.</p>
             </div>
           </div>
-
         </div>
-        <svg class="garden-transition" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-          <path class="transition-underpainting" d="M0 30C133 64 229 7 390 24s214 39 367 14S997 4 1138 25s218 25 302-8v55H0Z"/>
-          <path class="transition-paper" d="M0 44c137 28 244-18 391-9s235 34 382 12S1019 25 1152 38s213 16 288-7v41H0Z"/>
-        </svg>
       </section>
 
-      <!-- Future Projects section: insert approved projects here, before About.
-           Use stacked rows with real titles, descriptions, links and optional images.
-           Add navigation and a hero link only when this section has real content. -->
-
-      <section class="about section-space" id="about" aria-labelledby="about-title">
-        <svg class="about-edge" viewBox="0 0 140 360" fill="none" aria-hidden="true" focusable="false">
-          <g class="edge-stems">
-            <path d="M-15 358c62-87 54-185 112-302M19 281c31-25 61-35 91-39M44 205c-24-23-40-48-43-78M70 125c27-15 45-33 53-62"/>
-          </g>
-          <g class="edge-leaves">
-            <path d="M35 255c-36-11-46-34-42-63 31 11 46 32 42 63ZM46 220c7-34 27-51 60-53-11 32-28 49-60 53ZM58 165c-26-15-32-37-22-61 23 16 30 36 22 61ZM82 96c-9-28-1-50 22-64 7 27 0 48-22 64ZM15 317c21-32 46-44 74-35-17 29-43 41-74 35Z"/>
-          </g>
-        </svg>
+      <!-- TODO Projects: insert the section here when ready. -->
+      <section id="about" class="resume section-space" aria-labelledby="about-title">
         <div class="page-width about-layout">
-          <div class="section-heading">
+          <div class="resume-index">
             <span class="section-rule" aria-hidden="true"></span>
             <h2 id="about-title">About</h2>
+            <nav aria-label="About sections">
+              <a href="#skills">Skills</a>
+              <a href="#education">Education</a>
+              <a href="#experiences">Experiences</a>
+              <!-- <a href="#patents">Patents</a> -->
+              <!-- <a href="#publications">Selected Publications</a> -->
+              <!-- <a href="#presentations">Selected Conference Presentations</a> -->
+              <a href="#awards">Honors &amp; Awards</a>
+              <a href="#volunteer">Volunteer Experience</a>
+            </nav>
           </div>
-          <div class="about-content">
-            <p class="about-introduction">I’m seeking to apply my technical and research expertise to build <em>useful, usable and reliable</em> geospatial products.</p>
-            <dl class="experience-list">
-              <div class="experience-row">
-                <dt>Spatial analysis</dt>
-                <dd>Developing and optimizing spatial analysis workflows.</dd>
-              </div>
-              <div class="experience-row">
-                <dt>Web GIS</dt>
-                <dd>Experience across the software development lifecycle of interactive Web GIS applications.</dd>
-              </div>
-              <div class="experience-row">
-                <dt>UX research</dt>
-                <dd>Conducting user experience research to improve application functionality and usability.</dd>
-              </div>
-            </dl>
-            <p class="personal-note"><span class="small-flower" aria-hidden="true">✳</span> I love nature and forests, and I enjoy hiking.</p>
+          <div class="resume-content">
+            <section id="skills">
+              <h3>Skills</h3>
+              <ul class="skills">
+                <li><strong>GIS &amp; Spatial Analytics:</strong> ArcGIS Pro, ArcMap, QGIS, ENVI, GeoDa; Python (ArcPy, PyQGIS, PySAL, multiprocessing), R; spatial regression, spatial interpolation, suitability modeling, kernel density estimation, hot spot analysis</li>
+                <li><strong>WebGIS &amp; Software Development:</strong> JavaScript (ArcGIS API for JavaScript, Mapbox GL JS, Leaflet, D3.js), Vue.js, Angular, Git, Observable notebook, 3D visualization and BIM integration (glTF, 3D Tiles)</li>
+                <li><strong>Product Design &amp; Software Quality:</strong> Requirements analysis, prototyping, user-centered design (UCD), usability evaluation; software testing, debugging, technical documentation</li>
+                <li><strong>Generative AI:</strong> Large language models (LLMs), prompt engineering, retrieval augmented generation (RAG)</li>
+                <li><strong>Databases &amp; Geospatial Services:</strong> PostgreSQL(PostGIS), GeoServer, TileServer, WMS, WFS, WMTS, vector tiles, MBTiles</li>
+              </ul>
+            </section>
+
+            <section id="education">
+              <h3>Education</h3>
+              <article>
+                <h4>Ph.D. in Geographic Information Science and Cartography</h4>
+                <p class="dates">Sep. 2023 – Dec. 2027 (expected)</p>
+                <p class="organization">University of Iowa, School of Earth, Environment and Sustainability, Iowa City, IA</p>
+                <!-- TODO Dissertation -->
+                <!-- <p>Dissertation: TITLE</p> -->
+              </article>
+              <article>
+                <h4>M.S. in Geospatial Information Science</h4>
+                <p class="dates">Sep. 2018 – Dec. 2019</p>
+                <p class="organization">University of Maryland, Department of Geographical Sciences, College Park, MD</p>
+                <!-- TODO Capstone -->
+                <p>Capstone project: Spatio Analysis</p>
+              </article>
+              <article>
+                <h4>B.S. in Physical Geography, Resources and Environment</h4>
+                <p class="dates">Sep. 2014 – May 2018</p>
+                <p class="organization">Guangzhou University, School of Geographical Sciences, Guangzhou, China</p>
+              </article>
+              <article>
+                <h4>B.A. in English, Dual Degree</h4>
+                <p class="dates">Sep. 2015 – May 2017</p>
+                <p class="organization">Guangzhou University, School of Foreign Studies, Guangzhou, China</p>
+              </article>
+            </section>
+
+            <section id="experiences">
+              <h3>Experiences</h3>
+              <article>
+                <h4>Doctoral Researcher (Dissertation)</h4>
+                <p class="dates">Jul. 2026 – present</p>
+                <p class="organization">School of Earth, Environment and Sustainability, University of Iowa, Iowa City, IA</p>
+                <ul>
+                  <li>Developed a design framework based on UCD to guide the interactive map design for small-area cancer estimates for public health professionals and researchers</li>
+                  <li>Developing an agentic LLM workflow using RAG to generate map summaries in plain language</li>
+                </ul>
+              </article>
+              <article>
+                <h4>Graduate Consultant (Spatial Statistics)</h4>
+                <p class="dates">Sep. 2026 – present</p>
+                <p class="organization">Center for Social Science Innovation, University of Iowa, Iowa City, IA</p>
+                <ul>
+                  <li>Designed and delivered a spatial data science workshop using Python notebooks and environmental health case studies</li>
+                  <li>Provided statistical consulting and conducted sensitivity analyses to assess research findings and support quality assurance</li>
+                </ul>
+              </article>
+              <article>
+                <h4>Research Assistant (Spatial Data Analysis)</h4>
+                <p class="dates">May. 2026 – Aug. 2026; Aug. 2024 – Dec. 2025; Aug. 2023 – Dec. 2023</p>
+                <p class="organization">Center for Health Effects of Environmental Contamination, University of Iowa, Iowa City, IA</p>
+                <ul>
+                  <li>Applied spatial statistical and GeoAI methods, including spatial autocorrelation, MGWR, XGBoost with SHAP and Self-Organizing Map to examine relationships between social vulnerability and environmental exposure</li>
+                  <li>Developed spatial analysis workflows in Python to investigate associations between the application of 85 pesticide compounds and cancer incidence rate</li>
+                  <li>Authored 2 first-author manuscripts for peer-reviewed journals and presented research findings at 3 academic conferences</li>
+                  <li>Collaborated with researchers and experts in environmental science, epidemiology, and cancer surveillance</li>
+                </ul>
+              </article>
+              <article>
+                <h4>Teaching Assistant (GIS &amp; Geovisualization)</h4>
+                <p class="organization">School of Earth, Environment, and Sustainability, University of Iowa, Iowa City, IA</p>
+                <h5>Foundations of GIS</h5>
+                <p class="dates">Aug. 2026 – Dec 2026; Jan. 2024 – May 2024</p>
+                <ul>
+                  <li>Taught ArcGIS Pro lab sessions for 30–50 students, covering cartographic design, spatial data processing, raster analysis, and suitability modeling</li>
+                  <li>Validated and updated tutorials for new ArcGIS Pro functionality, evaluated assignments, and provided map design feedback</li>
+                </ul>
+                <h5>Geographic Visualization</h5>
+                <p class="dates">Jan. 2026 – May 2026</p>
+                <ul>
+                  <li>Developed and updated Observable notebook tutorials in D3.js for thematic mapping and led lab sessions for 25 students</li>
+                </ul>
+              </article>
+              <article>
+                <h4>Research Assistant (WebGIS Development &amp; UCD), NIH-Funded Project</h4>
+                <p class="dates">May 2024 – Aug. 2024</p>
+                <p class="organization">Department of Biostatistics, University of Iowa, Iowa City, IA</p>
+                <ul>
+                  <li>Developed an interactive cancer mapping application to address the needs of public health professionals and researchers</li>
+                  <li>Participated in 3 focus groups and refined application functionality and usability based on user feedback</li>
+                  <li>Assisted in deploying the application on the Iowa Cancer Registry and New Mexico Tumor Registry website, with the Iowa deployment recording approximately 6,700 active users in 2026</li>
+                </ul>
+              </article>
+              <article>
+                <h4>Research Assistant (AI Education Curriculum Design)</h4>
+                <p class="dates">Apr. 2023 – Aug. 2023</p>
+                <p class="organization">Institute of Space and Earth Information Science, Chinese University of Hong Kong, Hong Kong</p>
+                <ul>
+                  <li>Designed AI and sustainability curriculum for an education program targeting 238 secondary schools in Hong Kong</li>
+                  <li>Developed Python tutorials integrating satellite imagery and GeoAI for practical learning activities</li>
+                </ul>
+              </article>
+              <article>
+                <h4>GIS Developer</h4>
+                <p class="dates">May 2020 – Apr. 2023</p>
+                <p class="organization">Augur Intelligence Technology Ltd., Guangzhou, China</p>
+                <h5>WebGIS Development &amp; Software Testing</h5>
+                <ul>
+                  <li>Collaborated with product managers to analyze client requirements and design application functionality</li>
+                  <li>Developed the front end of 7 geospatial applications, including web and mobile interfaces, 2D and 3D dashboards, and system administration portals, using Git for version control</li>
+                  <li>Collaborated with QA engineers to reproduce, diagnose, and fix software bugs</li>
+                </ul>
+                <h5>Geospatial Data Processing &amp; Analytics</h5>
+                <ul>
+                  <li>Automated the generation of synthetic geospatial datasets to support system performance and scalability testing</li>
+                  <li>Optimized Python geospatial workflows (IDW interpolation, hot spot analysis, KDE) with parallel computing to process 10 million building features.</li>
+                  <li>Published and maintained geospatial web services using GeoServer and TileServer</li>
+                  <li>Developed BIM data processing workflows for web visualization using glTF and 3D Tiles</li>
+                </ul>
+                <h5>Technical Documentation &amp; Innovation</h5>
+                <ul>
+                  <li>Documented software functionality and configuration procedures</li>
+                  <li>Led and supported the preparation of 4 software patent applications</li>
+                </ul>
+              </article>
+            </section>
+
+            <!-- TODO patents -->
+            <!--
+            <section id="patents">
+              <h3>Patents</h3>
+              <ul>
+                <li>ENTRY</li>
+              </ul>
+            </section>
+            -->
+
+            <!-- TODO publications -->
+            <!--
+            <section id="publications">
+              <h3>Selected Publications</h3>
+              <ul>
+                <li>ENTRY</li>
+              </ul>
+            </section>
+            -->
+
+            <!-- TODO presentations -->
+            <!--
+            <section id="presentations">
+              <h3>Selected Conference Presentations</h3>
+              <ul>
+                <li>ENTRY</li>
+              </ul>
+            </section>
+            -->
+
+            <section id="awards">
+              <h3>Honors &amp; Awards</h3>
+              <ul class="awards">
+                <li>North American Cartographic Information Society Student Travel Grant <span class="dates">Oct. 2025</span></li>
+                <li>Cartography and Geographic Information Science International Conference Grant <span class="dates">Mar. 2025</span></li>
+                <li>Center for Global and Regional Environmental Research Graduate Student Conference Travel Award <span class="dates">Sep. 2024</span></li>
+                <li>I-GUIDE Summer School Travel Grant and Winning Team <span class="dates">Aug. 2024</span></li>
+                <li>International Cartographic Association Scholarship <span class="dates">Jun. 2024</span></li>
+                <li>Graduate College Scholarship, University of Iowa <span class="dates">Aug. 2023</span></li>
+                <li>Outstanding Employee Award, Augur Intelligence Technology Ltd. <span class="dates">Jan. 2022</span></li>
+                <li>College Scholarship, Guangzhou University <span class="dates">2015, 2016, 2017</span></li>
+              </ul>
+            </section>
+
+            <section id="volunteer">
+              <h3>Volunteer Experience</h3>
+              <article>
+                <h4>Open Science Team Member</h4>
+                <p class="dates">Dec. 2023 – Aug. 2024</p>
+                <p class="organization">Science Core Heuristics for Open Science Outcomes in Learning, NASA Transform to Open Science Training Initiative</p>
+                <ul>
+                  <li>Reviewed curriculum materials and provided feedback to improve their clarity and usability for students and researchers learning reproducible data science workflows.</li>
+                  <li>Completed open science training and participated in workshops supporting NASA's Transform to Open Science initiative.</li>
+                </ul>
+              </article>
+              <article>
+                <h4>Mentor</h4>
+                <h5>Secondary Student Training Program, University of Iowa</h5>
+                <p class="dates">Jun. 2024 – Aug. 2024</p>
+                <ul>
+                  <li>Mentored two high school students in applying spatial analysis methods and contributing to ongoing research projects</li>
+                </ul>
+                <h5>Peer Mentorship Program, School of Earth, Environment and Sustainability, University of Iowa</h5>
+                <p class="dates">Sep. 2026 – present</p>
+                <ul>
+                  <li>Mentored two new graduate students in navigating graduate school, and accessing research resources</li>
+                </ul>
+              </article>
+            </section>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <!-- Add id="contact" and approved contact details here when supplied. -->
+    <footer class="site-footer" id="contact">
       <div class="page-width footer-inner">
         <p class="footer-name">Joyce<span aria-hidden="true">.</span></p>
+        <!-- TODO Contact -->
+        <!-- <a href="mailto:EMAIL">EMAIL</a> -->
+        <!-- <a href="tel:PHONE">PHONE</a> -->
         <a href="#home">Back to top <span aria-hidden="true">↑</span></a>
       </div>
     </footer>

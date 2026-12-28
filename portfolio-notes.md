@@ -63,8 +63,7 @@ Body text and supporting text are at least 1rem; browser zoom remains enabled.
   headings and experience rows here. The botanical SVG is inline and decorative.
 - `style.css`: all styling. The `:root` block at the top contains shared colors,
   fonts, page width and spacing. Responsive rules are near the end.
-- `assets/`: future approved CV and project images. `.gitkeep` retains this empty
-  folder in Git; it is not part of the visible page.
+- `assets/` holds project materials and the future public CV.
 - `portfolio-notes.md`: these design decisions, editing guidance and pending work.
 
 No JavaScript is needed. Navigation and buttons use ordinary anchor links.
@@ -77,37 +76,182 @@ Open `index.html` in a browser from Windows File Explorer. No local server,
 installation or build is needed. Relative links also support GitHub Pages.
 Keep filenames and link capitalization identical and use forward slashes.
 
-## Content and pending additions
+## 后续补充指南
 
-All visible biographical facts come from Joyce’s brief. The opening paragraph
-uses the approved plan’s exact text. About describes the supplied spatial
-analysis, Web GIS and UX research experience, career goal and interest in hiking.
-No jobs, qualifications, dates, project outcomes or external links were added.
+在 VS Code 打开 index.html，按 Ctrl+F 搜索 TODO。模板保留在 HTML 注释中，访客看不到。
+填好后，删除对应代码两端的 <!-- 和 -->，保留 TODO 提示本身的注释。按 Ctrl+S 保存，再在浏览器按 Ctrl+R 刷新。
 
-### CV
+- TODO CV — 将确认公开的 PDF 放在 assets/cv.pdf，启用下一行 Download CV。文件名不同就同步修改链接。项目素材中的旧文件未用作下载。
+- TODO Dissertation — 用论文题目替换 TITLE 并启用该行。
+- TODO Capstone — Spatio Analysis 按原文显示，直接修改这行即可。
+- TODO patents、TODO publications、TODO presentations — 分别填入专利、论文、会议报告。替换 ENTRY，多条可复制 li 行。启用对应 section 后，搜索 About sections，启用同名目录链接。
+- TODO Contact — 把两个 EMAIL 都换成公开邮箱，启用该行和顶部 Contact 链接。电话可选，两个 PHONE 分别填拨号号码和显示号码。
+- TODO Projects — 在 Home 和 About 之间添加 id 为 projects 的作品区，再启用顶部 Projects 链接。
 
-No CV file or public-sharing approval has been supplied. Do not show a placeholder
-button. Once Joyce supplies and approves the file, put it in `assets/`, then add
-a real relative download link in `.hero-actions`. Label it “Download CV,” give
-it a filled cream background and dark green text, and place it before the
-secondary About and Projects links. Verify the actual filename before linking.
+## Public content
 
-### Projects
+Home keeps Joyce’s approved GIS introduction, career goal, three areas of expertise and hiking note.
+About contains the full supplied CV. The public entries below follow the source text with the editing marker removed.
 
-There are no supplied projects yet. An HTML comment marks their future position
-between Home and About; no empty section or Projects navigation link is visible.
-When content arrives, add a section with `id="projects"`, a Projects heading and
-stacked editorial rows. Each row can include a real title, Joyce’s role,
-description and approved destination. Only use images supplied or approved for
-the project, with meaningful alternative text. Keep descriptions at least 1rem.
-Add Projects to the navigation and “View projects” to the hero only then.
+SKILLS
 
-### Contact
+- GIS & Spatial Analytics: ArcGIS Pro, ArcMap, QGIS, ENVI, GeoDa; Python (ArcPy, PyQGIS, PySAL, multiprocessing), R; spatial regression, spatial interpolation, suitability modeling, kernel density estimation, hot spot analysis
 
-No public contact details have been provided. The footer currently contains only
-Joyce’s name and a Back to top link. Add approved contact details in this footer,
-give it `id="contact"`, and add a Contact navigation link once the content exists.
-Do not add example addresses, social profiles or a nonfunctional contact form.
+- WebGIS & Software Development: JavaScript (ArcGIS API for JavaScript, Mapbox GL JS, Leaflet, D3.js), Vue.js, Angular, Git, Observable notebook, 3D visualization and BIM integration (glTF, 3D Tiles)
+
+- Product Design & Software Quality: Requirements analysis, prototyping, user-centered design (UCD), usability evaluation; software testing, debugging, technical documentation
+
+- Generative AI: Large language models (LLMs), prompt engineering, retrieval augmented generation (RAG)
+
+- Databases & Geospatial Services: PostgreSQL(PostGIS), GeoServer, TileServer, WMS, WFS, WMTS, vector tiles, MBTiles
+
+EDUCATION
+
+Ph.D. in Geographic Information Science and Cartography Sep. 2023 – Dec. 2027 (expected)
+
+University of Iowa, School of Earth, Environment and Sustainability, Iowa City, IA
+
+M.S. in Geospatial Information Science Sep. 2018 – Dec. 2019
+
+University of Maryland, Department of Geographical Sciences, College Park, MD
+
+Capstone project: Spatio Analysis
+
+B.S. in Physical Geography, Resources and Environment Sep. 2014 – May 2018
+
+Guangzhou University, School of Geographical Sciences, Guangzhou, China
+
+B.A. in English, Dual Degree Sep. 2015 – May 2017
+
+Guangzhou University, School of Foreign Studies, Guangzhou, China
+
+EXPERIENCES
+
+Doctoral Researcher (Dissertation) Jul. 2026 – present
+
+School of Earth, Environment and Sustainability, University of Iowa, Iowa City, IA
+
+- Developed a design framework based on UCD to guide the interactive map design for small-area cancer estimates for public health professionals and researchers
+
+- Developing an agentic LLM workflow using RAG to generate map summaries in plain language
+
+Graduate Consultant (Spatial Statistics) Sep. 2026 – present
+
+Center for Social Science Innovation, University of Iowa, Iowa City, IA
+
+- Designed and delivered a spatial data science workshop using Python notebooks and environmental health case studies
+
+- Provided statistical consulting and conducted sensitivity analyses to assess research findings and support quality assurance
+
+Research Assistant (Spatial Data Analysis) May. 2026 – Aug. 2026; Aug. 2024 – Dec. 2025; Aug. 2023 – Dec. 2023
+
+Center for Health Effects of Environmental Contamination, University of Iowa, Iowa City, IA
+
+- Applied spatial statistical and GeoAI methods, including spatial autocorrelation, MGWR, XGBoost with SHAP and Self-Organizing Map to examine relationships between social vulnerability and environmental exposure
+
+- Developed spatial analysis workflows in Python to investigate associations between the application of 85 pesticide compounds and cancer incidence rate
+
+- Authored 2 first-author manuscripts for peer-reviewed journals and presented research findings at 3 academic conferences
+
+- Collaborated with researchers and experts in environmental science, epidemiology, and cancer surveillance
+
+Teaching Assistant (GIS & Geovisualization)
+
+School of Earth, Environment, and Sustainability, University of Iowa, Iowa City, IA
+
+- Foundations of GIS Aug. 2026 – Dec 2026; Jan. 2024 – May 2024
+
+- Taught ArcGIS Pro lab sessions for 30–50 students, covering cartographic design, spatial data processing, raster analysis, and suitability modeling
+
+- Validated and updated tutorials for new ArcGIS Pro functionality, evaluated assignments, and provided map design feedback
+
+- Geographic Visualization Jan. 2026 – May 2026
+
+- Developed and updated Observable notebook tutorials in D3.js for thematic mapping and led lab sessions for 25 students
+
+Research Assistant (WebGIS Development & UCD), NIH-Funded Project May 2024 – Aug. 2024
+
+Department of Biostatistics, University of Iowa, Iowa City, IA
+
+- Developed an interactive cancer mapping application to address the needs of public health professionals and researchers
+
+- Participated in 3 focus groups and refined application functionality and usability based on user feedback
+
+- Assisted in deploying the application on the Iowa Cancer Registry and New Mexico Tumor Registry website, with the Iowa deployment recording approximately 6,700 active users in 2026
+
+Research Assistant (AI Education Curriculum Design) Apr. 2023 – Aug. 2023
+
+Institute of Space and Earth Information Science, Chinese University of Hong Kong, Hong Kong
+
+- Designed AI and sustainability curriculum for an education program targeting 238 secondary schools in Hong Kong
+
+- Developed Python tutorials integrating satellite imagery and GeoAI for practical learning activities
+
+GIS Developer May 2020 – Apr. 2023
+
+Augur Intelligence Technology Ltd., Guangzhou, China
+
+- WebGIS Development & Software Testing
+
+- Collaborated with product managers to analyze client requirements and design application functionality
+
+- Developed the front end of 7 geospatial applications, including web and mobile interfaces, 2D and 3D dashboards, and system administration portals, using Git for version control
+
+- Collaborated with QA engineers to reproduce, diagnose, and fix software bugs
+
+- Geospatial Data Processing & Analytics
+
+- Automated the generation of synthetic geospatial datasets to support system performance and scalability testing
+
+- Optimized Python geospatial workflows (IDW interpolation, hot spot analysis, KDE) with parallel computing to process 10 million building features.
+
+- Published and maintained geospatial web services using GeoServer and TileServer
+
+- Developed BIM data processing workflows for web visualization using glTF and 3D Tiles
+
+- Technical Documentation & Innovation
+
+- Documented software functionality and configuration procedures
+
+- Led and supported the preparation of 4 software patent applications
+
+HONORS & AWARDS
+
+North American Cartographic Information Society Student Travel Grant Oct. 2025
+
+Cartography and Geographic Information Science International Conference Grant Mar. 2025
+
+Center for Global and Regional Environmental Research Graduate Student Conference Travel Award Sep. 2024
+
+I-GUIDE Summer School Travel Grant and Winning Team Aug. 2024
+
+International Cartographic Association Scholarship Jun. 2024
+
+Graduate College Scholarship, University of Iowa Aug. 2023
+
+Outstanding Employee Award, Augur Intelligence Technology Ltd. Jan. 2022
+
+College Scholarship, Guangzhou University 2015, 2016, 2017
+
+VOLUNTEER EXPERIENCE
+
+Open Science Team Member Dec. 2023 – Aug. 2024
+
+Science Core Heuristics for Open Science Outcomes in Learning, NASA Transform to Open Science Training Initiative
+
+- Reviewed curriculum materials and provided feedback to improve their clarity and usability for students and researchers learning reproducible data science workflows.
+
+- Completed open science training and participated in workshops supporting NASA's Transform to Open Science initiative.
+
+Mentor
+
+Secondary Student Training Program, University of Iowa Jun. 2024 – Aug. 2024
+
+- Mentored two high school students in applying spatial analysis methods and contributing to ongoing research projects
+
+Peer Mentorship Program, School of Earth, Environment and Sustainability, University of Iowa Sep. 2026 – present
+
+- Mentored two new graduate students in navigating graduate school, and accessing research resources
 
 ## Responsive and accessible behavior
 
