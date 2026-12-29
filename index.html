@@ -22,7 +22,7 @@
         </a>
         <nav aria-label="Main navigation">
           <a href="#home">Home</a>
-          <!-- <a href="#projects">Projects</a> -->
+          <a href="projects.html">Projects</a>
           <a href="#about">About</a>
           <!-- <a href="#contact">Contact</a> -->
         </nav>
@@ -88,6 +88,7 @@
               <div class="hero-actions">
                 <!-- TODO CV -->
                 <!-- <a class="button-primary" href="assets/cv.pdf" download>Download CV</a> -->
+                <a class="button-secondary" href="#projects">View projects</a>
                 <a class="button-secondary" href="#about">About me <span aria-hidden="true">↘</span></a>
               </div>
             </div>
@@ -130,7 +131,53 @@
         </div>
       </section>
 
-      <!-- TODO Projects: insert the section here when ready. -->
+      <section class="projects section-space" id="projects" aria-labelledby="projects-title">
+        <div class="page-width">
+          <span class="section-rule" aria-hidden="true"></span>
+          <div class="section-heading">
+            <h2 id="projects-title">Featured Projects</h2>
+            <a href="projects.html">View all projects →</a>
+          </div>
+          <div class="project-grid">
+            <article class="project" id="project-camsa-narrative">
+              <a class="project-link" href="projects.html?project=camsa-narrative#camsa-narrative" aria-labelledby="title-camsa-narrative year-camsa-narrative">
+                <div class="project-cover"><img loading="lazy" src="assets/camsa-narrative-card.webp" alt="A lung cancer map of Bernalillo County alongside a panel for audience-specific interpretations."></div>
+                <p class="project-type">CAMSA · Aim 2</p>
+                <div class="project-caption">
+                  <h3 id="title-camsa-narrative">From Map Patterns to Map Interpretation</h3>
+                  <time class="project-year" id="year-camsa-narrative" datetime="2026">2026</time>
+                </div>
+                <p class="project-summary">How can one cancer map explain its findings to the public, health professionals and researchers?</p>
+              </a>
+            </article>
+
+            <article class="project" id="project-camsa">
+              <a class="project-link" href="projects.html?project=camsa#camsa" aria-labelledby="title-camsa year-camsa">
+                <div class="project-cover"><img loading="lazy" src="assets/camsa-card.webp" alt="Iowa colorectal cancer incidence map with filters and a table of small-area estimates."></div>
+                <p class="project-type">NIH-Funded Research</p>
+                <div class="project-caption">
+                  <h3 id="title-camsa">CAMSA</h3>
+                  <time class="project-year" id="year-camsa" datetime="2024">2024</time>
+                </div>
+                <p class="project-summary">An interactive cancer mapping application designed to support public health professionals and researchers.</p>
+              </a>
+            </article>
+
+            <article class="project" id="project-iowa">
+              <a class="project-link" href="projects.html?project=groundwater#groundwater" aria-labelledby="title-groundwater year-groundwater">
+                <div class="project-cover"><img loading="lazy" src="assets/iowa-preview.webp" alt="Iowa census tract map linked to a parallel coordinates plot."></div>
+                <p class="project-type">GEOG 5540 · Geographic Visualization</p>
+                <div class="project-caption">
+                  <h3 id="title-groundwater">Groundwater Contamination Exposure, Social Vulnerability and Health Impact in Iowa</h3>
+                  <time class="project-year" id="year-groundwater" datetime="2024">2024</time>
+                </div>
+                <p class="project-summary">An interactive geovisualization project exploring nitrate exposure, social vulnerability and health risks in Iowa.</p>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section id="about" class="resume section-space" aria-labelledby="about-title">
         <div class="page-width about-layout">
           <div class="resume-index">
@@ -140,9 +187,9 @@
               <a href="#skills">Skills</a>
               <a href="#education">Education</a>
               <a href="#experiences">Experiences</a>
-              <!-- <a href="#patents">Patents</a> -->
-              <!-- <a href="#publications">Selected Publications</a> -->
-              <!-- <a href="#presentations">Selected Conference Presentations</a> -->
+              <a href="#patents">Patents</a>
+              <a href="#publications">Publications</a>
+              <a href="#presentations">Conference Presentations</a>
               <a href="#awards">Honors &amp; Awards</a>
               <a href="#volunteer">Volunteer Experience</a>
             </nav>
@@ -209,7 +256,7 @@
               </article>
               <article>
                 <h4>Research Assistant (Spatial Data Analysis)</h4>
-                <p class="dates">May. 2026 – Aug. 2026; Aug. 2024 – Dec. 2025; Aug. 2023 – Dec. 2023</p>
+                <p class="dates">Aug. 2023 – Dec. 2023; Aug. 2024 – Dec. 2025; May. 2026 – Aug. 2026; </p>
                 <p class="organization">Center for Health Effects of Environmental Contamination, University of Iowa, Iowa City, IA</p>
                 <ul>
                   <li>Applied spatial statistical and GeoAI methods, including spatial autocorrelation, MGWR, XGBoost with SHAP and Self-Organizing Map to examine relationships between social vulnerability and environmental exposure</li>
@@ -222,7 +269,7 @@
                 <h4>Teaching Assistant (GIS &amp; Geovisualization)</h4>
                 <p class="organization">School of Earth, Environment, and Sustainability, University of Iowa, Iowa City, IA</p>
                 <h5>Foundations of GIS</h5>
-                <p class="dates">Aug. 2026 – Dec 2026; Jan. 2024 – May 2024</p>
+                <p class="dates">Jan. 2024 – May 2024; Aug. 2026 – Dec 2026</p>
                 <ul>
                   <li>Taught ArcGIS Pro lab sessions for 30–50 students, covering cartographic design, spatial data processing, raster analysis, and suitability modeling</li>
                   <li>Validated and updated tutorials for new ArcGIS Pro functionality, evaluated assignments, and provided map design feedback</li>
@@ -277,35 +324,36 @@
               </article>
             </section>
 
-            <!-- TODO patents -->
-            <!--
             <section id="patents">
               <h3>Patents</h3>
               <ul>
-                <li>ENTRY</li>
+                <li><strong>Cai, J.</strong>, Chen, S., Chen, M., Li, D., Su, J., Xie, Q., &amp; Deng, M. (2026). Method for Lightweight Construction and Rendering of BIM Models through Level of Detail for Web-Based Visualization. Chinese Patent Publication No. <a href="https://patents.google.com/patent/CN114283231A/en?oq=CN114283231A">CN114283231A</a>.</li>
+                <li>Li, D., Deng, M., <strong>Cai, J.</strong>, Xie, Q., Fang, Y., Chen, M. (2026). 3D Building Model Rendering and Geospatial Positioning in Web GIS. Chinese Patent Publication No. CN115496847B.</li>
+                <li>Chen, M., Kong, X., Deng, M., <strong>Cai, J.</strong>, Liang, N., &amp; Huang, G. (2026). Method and System for Visualizing and Assessing Risks and Hazards in Large Numbers of Buildings. Chinese Invention Patent No. <a href="https://patents.google.com/patent/CN116523378A/en?oq=CN116523378A">CN116523378A</a>.</li>
+                <li>Wang, J., Deng, M., <strong>Cai, J.</strong>, Fang, Y., Chen, M., Su, J., &amp; Xie, Q. (2025). Method, System, and Storage Medium for Generating Hierarchical Level-of-Detail Models Based on Semantic Segmentation of BIM Components. Chinese Invention Patent No. <a href="https://patents.google.com/patent/CN115270237B/en?oq=CN115270237B">CN115270237B</a>.</li>
               </ul>
             </section>
-            -->
 
-            <!-- TODO publications -->
-            <!--
             <section id="publications">
-              <h3>Selected Publications</h3>
+              <h3>Publications</h3>
               <ul>
-                <li>ENTRY</li>
+                <li>Gerdes, E. O. W., <strong>Cai, J.</strong>, Mahoney, C., Brown, G. D., Clark, J., Charlton, M. E., Koylu, C., Roberts, E. K., McKelvey, B. A., Wiggins, C. L., Meisner, A. W., Christian, W. J., Huang, B., Smith, M. J., Oleson, J. J., &amp; Nash, S. H. (2026). Estimating Small Area Statistics and Developing a Novel Mapping Tool to Display Them Using a User-Centered Design Process. <em>JCO Clinical Cancer Informatics</em>, 10(2), e2500139. <a href="https://doi.org/10.1200/CCI-25-00139">https://doi.org/10.1200/CCI-25-00139</a></li>
+                <li><strong>Cai, J.</strong>, Wissler Gerdes, E. O., Mahoney, C., Brown, G. D., Clark, J., Charlton, M. E., Roberts, E. K., McKelvey, B. A., Wiggins, C. L., Meisner, A. W., Christian, W. J., Huang, B., Oleson, J. J., Nash, S. H., &amp; Koylu, C. (2025). Understanding Users in Small Area Cancer Mapping: Insights from the Early Stages of a User-Centered Design Process. <em>Advances in Cartography and GIScience of the ICA</em>, 5, 1–8. <a href="https://doi.org/10.5194/ica-adv-5-7-2025">https://doi.org/10.5194/ica-adv-5-7-2025</a></li>
+                <li><strong>Cai, J.</strong>, Kwan, M.-P., Hou, C., Liu, D., &amp; Yam, Y. (2023). Curriculum Design of Artificial Intelligence and Sustainability in Secondary School. <em>I-GUIDE Forum</em>. <a href="https://doi.org/10.5703/1288284317666">https://doi.org/10.5703/1288284317666</a></li>
+                <li>Nwajiaku, C., Koylu, C., &amp; <strong>Cai, J.</strong> (2026). Roots &amp; Migrants: A user-centered design of an interactive mapping platform for teaching and learning historical population dynamics in the U.S. <em>Cartography and Geographic Information Science</em>, <em>0</em>(0), 1–16. <a href="https://doi.org/10.1080/15230406.2026.2729303">https://doi.org/10.1080/15230406.2026.2729303</a></li>
               </ul>
             </section>
-            -->
 
-            <!-- TODO presentations -->
-            <!--
             <section id="presentations">
-              <h3>Selected Conference Presentations</h3>
+              <h3>Conference Presentations</h3>
               <ul>
-                <li>ENTRY</li>
+                <li><strong>Cai, J.</strong>, &amp; Koylu, C. (October 2025). A User-Centered Design Process for Small Area Cancer Mapping. North American Cartographic Information Society Annual Meeting, Louisville, KY.</li>
+                <li><strong>Cai, J.</strong>, Wissler Gerdes, E. O., Mahoney, C., Brown, G. D., Clark, J., Charlton, M. E., Roberts, E. K., McKelvey, B. A., Wiggins, C. L., Meisner, A. W., Christian, W. J., Huang, B., Oleson, J. J., Nash, S. H., &amp; Koylu, C. (August 2025). Understanding Users in Small Area Cancer Mapping: Insights from the Early Stages of a User-Centered Design Process. 32nd International Cartographic Conference, Vancouver, Canada.</li>
+                <li><strong>Cai, J.</strong>, Koylu, C., Tate, E., Cwiertny, D. (September 2024). Social Vulnerability and Exposure to Private Well Nitrate Contamination in Iowa. Iowa Water Conference, Iowa City, IA.</li>
+                <li><strong>Cai, J.</strong>, Koylu, C., Tate, E., &amp; Cwiertny, D. (June 2024). Social Vulnerability and Health Impact of Well Nitrate Contamination Exposure in Iowa: An Interpretable Machine Learning Approach. CaGIS and UCGIS Symposium, Columbus, OH.</li>
+                <li><strong>Cai, J.</strong>, Kwan, M.-P., Hou, C., Liu, D., &amp; Yam, Y. (October 2023). Curriculum Design of Artificial Intelligence and Sustainability in Secondary School. I-GUIDE Forum, New York, NY.</li>
               </ul>
             </section>
-            -->
 
             <section id="awards">
               <h3>Honors &amp; Awards</h3>

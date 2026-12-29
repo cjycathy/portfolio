@@ -66,7 +66,7 @@ Body text and supporting text are at least 1rem; browser zoom remains enabled.
 - `assets/` holds project materials and the future public CV.
 - `portfolio-notes.md`: these design decisions, editing guidance and pending work.
 
-No JavaScript is needed. Navigation and buttons use ordinary anchor links.
+The projects page uses vanilla JavaScript to display a case study from the project query parameter. Fragment links also work without JavaScript.
 Optional movement includes smooth anchor scrolling, short button color/arrow
 transitions and one small four-second cloud drift on page load.
 There is no looping animation or moving background. All motion is limited to
@@ -84,9 +84,24 @@ Keep filenames and link capitalization identical and use forward slashes.
 - TODO CV — 将确认公开的 PDF 放在 assets/cv.pdf，启用下一行 Download CV。文件名不同就同步修改链接。项目素材中的旧文件未用作下载。
 - TODO Dissertation — 用论文题目替换 TITLE 并启用该行。
 - TODO Capstone — Spatio Analysis 按原文显示，直接修改这行即可。
-- TODO patents、TODO publications、TODO presentations — 分别填入专利、论文、会议报告。替换 ENTRY，多条可复制 li 行。启用对应 section 后，搜索 About sections，启用同名目录链接。
+- 在 index.html 搜索 id="patents"、id="publications" 或 id="presentations"，在对应列表内复制一行 <li>…</li> 并替换引文。
 - TODO Contact — 把两个 EMAIL 都换成公开邮箱，启用该行和顶部 Contact 链接。电话可选，两个 PHONE 分别填拨号号码和显示号码。
-- TODO Projects — 在 Home 和 About 之间添加 id 为 projects 的作品区，再启用顶部 Projects 链接。
+## Projects
+
+GEOG 5540 stays on one card. Its five visualization links follow finalProject.html in order. Two open Observable notebooks. Three open iowa-*.html copies using the existing online libraries and data/iowa-maps.js for direct file access. PNG previews work offline. The shared map uses IA_SVI_tract3.json boundaries and sensitivity variables.json. All 825 tract IDs, counties and three risk values match the original risk dataset. Edit the list inside #groundwater in projects.html.
+
+Home features three research cards. Keep their previews in index.html and projects.html in sync. Edit full stories in projects.html. The abbreviated publication and presentation lists use titles and venues from About. Keep both sections in sync. CAMSA draws on the NIH role and screenshot. NYC uses the capstone README and its poster link. Iowa uses the final paper and five visualizations. Bookstore Map uses the introduction, README and a shop photo. Reading Search uses the GEOG 655 report. The two Word reports are linked directly. Keep legacy database configuration and source examples containing passwords out of public uploads.
+
+- **CAMSA Narrative** (Aim 2) — From Map Patterns to Map Interpretation. The screenshot is extracted from CAMSA narrative.pdf.
+- **CAMSA** (NIH-Funded Research) — An interactive cancer mapping application designed to support public health professionals and researchers. Web GIS Developer & UX Researcher.
+- **NYC Public Sentiment Map** (Master’s Capstone Project) — A Web GIS application exploring spatial and temporal patterns of public sentiment in New York City using Twitter data and statistical modeling. Design, Development, Data & Modelling.
+- **Groundwater Contamination Exposure, Social Vulnerability and Health Impact in Iowa** (GEOG 5540 · Geographic Visualization) — An interactive geovisualization project exploring nitrate exposure, social vulnerability and health risks in Iowa. Geovisualization Designer & Developer.
+- **Bookstore Map** (GEOG 657 · Web Programming) — An interactive map for finding independent bookstores and exploring cultural activities. GIS Application Developer.
+- **Reading Search Application** (GEOG 655 · Spatial Database) — A search application for finding libraries and cultural activities by district and type. GIS Application Developer.
+
+Each card links directly to its full case study. Update the year beside its title and in its detail header. CAMSA uses the 2024 NIH development appointment, Aim 2 the 2026 dissertation start, and Groundwater the 2024 final paper. Earlier Work dates come from the NYC capstone poster, Bookstore footer and Reading Search report, all from 2019. Reading Search and Bookstore Map are separate projects.
+
+Card images use -card.webp or -preview.webp. Full screenshots and project materials load on the selected detail page.
 
 ## Public content
 
@@ -214,6 +229,38 @@ Augur Intelligence Technology Ltd., Guangzhou, China
 - Documented software functionality and configuration procedures
 
 - Led and supported the preparation of 4 software patent applications
+
+PATENTS
+
+- **Cai, J.**, Chen, S., Chen, M., Li, D., Su, J., Xie, Q., & Deng, M. (2026). Method for Lightweight Construction and Rendering of BIM Models through Level of Detail for Web-Based Visualization. Chinese Patent Publication No. [CN114283231A](https://patents.google.com/patent/CN114283231A/en?oq=CN114283231A).
+
+- Li, D., Deng, M., **Cai, J.**, Xie, Q., Fang, Y., Chen, M. (2026). 3D Building Model Rendering and Geospatial Positioning in Web GIS. Chinese Patent Publication No. CN115496847B.
+
+- Chen, M., Kong, X., Deng, M., **Cai, J.**, Liang, N., & Huang, G. (2026). Method and System for Visualizing and Assessing Risks and Hazards in Large Numbers of Buildings. Chinese Invention Patent No. [CN116523378A](https://patents.google.com/patent/CN116523378A/en?oq=CN116523378A).
+
+- Wang, J., Deng, M., **Cai, J.**, Fang, Y., Chen, M., Su, J., & Xie, Q. (2025). Method, System, and Storage Medium for Generating Hierarchical Level-of-Detail Models Based on Semantic Segmentation of BIM Components. Chinese Invention Patent No. [CN115270237B](https://patents.google.com/patent/CN115270237B/en?oq=CN115270237B).
+
+PUBLICATIONS
+
+- Gerdes, E. O. W., **Cai, J.**, Mahoney, C., Brown, G. D., Clark, J., Charlton, M. E., Koylu, C., Roberts, E. K., McKelvey, B. A., Wiggins, C. L., Meisner, A. W., Christian, W. J., Huang, B., Smith, M. J., Oleson, J. J., & Nash, S. H. (2026). Estimating Small Area Statistics and Developing a Novel Mapping Tool to Display Them Using a User-Centered Design Process. *JCO Clinical Cancer Informatics*, 10(2), e2500139. https://doi.org/10.1200/CCI-25-00139
+
+- **Cai, J.**, Wissler Gerdes, E. O., Mahoney, C., Brown, G. D., Clark, J., Charlton, M. E., Roberts, E. K., McKelvey, B. A., Wiggins, C. L., Meisner, A. W., Christian, W. J., Huang, B., Oleson, J. J., Nash, S. H., & Koylu, C. (2025). Understanding Users in Small Area Cancer Mapping: Insights from the Early Stages of a User-Centered Design Process. *Advances in Cartography and GIScience of the ICA*, 5, 1–8. https://doi.org/10.5194/ica-adv-5-7-2025
+
+- **Cai, J.**, Kwan, M.-P., Hou, C., Liu, D., & Yam, Y. (2023). Curriculum Design of Artificial Intelligence and Sustainability in Secondary School. *I-GUIDE Forum*. https://doi.org/10.5703/1288284317666
+
+- Nwajiaku, C., Koylu, C., & **Cai, J.** (2026). Roots & Migrants: A user-centered design of an interactive mapping platform for teaching and learning historical population dynamics in the U.S. *Cartography and Geographic Information Science*, *0*(0), 1–16. https://doi.org/10.1080/15230406.2026.2729303
+
+CONFERENCE PRESENTATIONS
+
+- **Cai, J.**, & Koylu, C. (October 2025). A User-Centered Design Process for Small Area Cancer Mapping. North American Cartographic Information Society Annual Meeting, Louisville, KY.
+
+- **Cai, J.**, Wissler Gerdes, E. O., Mahoney, C., Brown, G. D., Clark, J., Charlton, M. E., Roberts, E. K., McKelvey, B. A., Wiggins, C. L., Meisner, A. W., Christian, W. J., Huang, B., Oleson, J. J., Nash, S. H., & Koylu, C. (August 2025). Understanding Users in Small Area Cancer Mapping: Insights from the Early Stages of a User-Centered Design Process. 32nd International Cartographic Conference, Vancouver, Canada.
+
+- **Cai, J.**, Koylu, C., Tate, E., Cwiertny, D. (September 2024). Social Vulnerability and Exposure to Private Well Nitrate Contamination in Iowa. Iowa Water Conference, Iowa City, IA.
+
+- **Cai, J.**, Koylu, C., Tate, E., & Cwiertny, D. (June 2024). Social Vulnerability and Health Impact of Well Nitrate Contamination Exposure in Iowa: An Interpretable Machine Learning Approach. CaGIS and UCGIS Symposium, Columbus, OH.
+
+- **Cai, J.**, Kwan, M.-P., Hou, C., Liu, D., & Yam, Y. (October 2023). Curriculum Design of Artificial Intelligence and Sustainability in Secondary School. I-GUIDE Forum, New York, NY.
 
 HONORS & AWARDS
 
