@@ -18,7 +18,6 @@
   --page-gutter: clamp(1.25rem, 5vw, 4rem);
   --section-space: clamp(3rem, 6vw, 5rem);
   --header-offset: 6rem;
-  --grass-opacity: 0.42;
   --edge-opacity: 0.28;
 }
 
@@ -166,171 +165,104 @@ nav a:hover {
   text-decoration: underline;
 }
 
-/* The introduction stays content-sized, with no full-screen height. */
+/* Home introduction */
 .hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  color: var(--background);
-  background: var(--primary);
+  color: #203e33;
+  background: linear-gradient(180deg, var(--background), #fffaf0 25%, #fdf9ef 78%, var(--background));
 }
-
 .hero-inner {
-  position: relative;
-  z-index: 1;
-  padding-block: clamp(2.5rem, 5vw, 4rem);
-  padding-bottom: 6rem;
+  display: grid;
+  align-items: start;
+  gap: 1.5rem;
+  padding-block: clamp(1.25rem, 3vw, 2rem) 1.5rem;
+}
+.hero-copy {
+  min-width: 0;
+}
+.hero-location figcaption {
+  font: italic 1.25rem/1.4 var(--font-heading);
+}
+h1 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  letter-spacing: -.045em;
+  line-height: 1.04;
+}
+.hero-greeting,
+.summary-layout h2,
+#collection h1,
+#collection h2,
+#projects-title,
+#about-title {
+  font-size: clamp(1.35rem, 2.3vw, 2rem);
+  line-height: 1.35;
 }
 
-/* All texture is original SVG. It never intercepts a click or carries content. */
-.meadow,
-.meadow-clouds,
-.garden-transition,
+.hero-greeting {
+  font-family: var(--font-heading);
+  font-style: italic;
+  margin-bottom: .75em;
+}
+.hero h1 {
+  font-size: clamp(2rem, 10.6vw, 4.2rem);
+  overflow-wrap: anywhere;
+  max-width: 9.2em;
+}
+.hero-description, .hero-goal {
+  max-width: 43ch;
+  margin-top: 1.35em;
+  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+  line-height: 1.58;
+  text-wrap: pretty;
+  color: var(--text);
+}
+.hero-copy mark {
+  color: inherit;
+  font-style: normal;
+  background: linear-gradient(transparent 72%, var(--accent-pink) 72% 94%, transparent 94%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.hero-location {
+  width: min(100%, 32rem);
+  justify-self: center;
+  margin: 0;
+  text-align: center;
+}
+.hero-location img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+  /* Preserve the circular street print and dissolve the faint outer streets. */
+  -webkit-mask-image: radial-gradient(closest-side, black 78%, #000d 86%, transparent 100%);
+  mask-image: radial-gradient(closest-side, black 78%, #000d 86%, transparent 100%);
+}
+.hero-location figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .35em;
+  margin-top: -.6em;
+  font-size: clamp(1rem, 1.6vw, 1.3rem);
+}
+@media (min-width: 48rem) {
+  .hero-inner {
+    grid-template-columns: 47% 53%;
+    gap: 0;
+    padding-block: .5rem 1.5rem;
+  }
+  .hero-copy {
+    padding-top: clamp(1.5rem, 4vw, 3.5rem);
+  }
+  .hero h1 {
+    font-size: min(5.25vw, 4.2rem);
+  }
+  .hero-location { width: min(100%, max(20rem, 100svh - 10rem)); }
+}
 .about-edge {
   position: absolute;
   pointer-events: none;
-}
-
-.meadow {
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 8rem;
-}
-
-.meadow-distant {
-  fill: var(--surface);
-  opacity: 0.3;
-}
-
-.meadow-base {
-  fill: var(--secondary);
-}
-
-.meadow-shade {
-  fill: var(--primary);
-  opacity: 0.25;
-}
-
-.meadow-sweep {
-  fill: none;
-  stroke: var(--surface);
-  stroke-width: 14;
-  stroke-linecap: round;
-  opacity: 0.12;
-}
-
-.meadow-texture {
-  opacity: var(--grass-opacity);
-}
-
-.grass-light,
-.grass-dark,
-.grass-glint {
-  fill: none;
-  stroke-linecap: round;
-  stroke-width: 2.5;
-}
-
-.grass-light {
-  stroke: var(--surface);
-}
-
-.grass-dark {
-  stroke: var(--primary);
-}
-
-.grass-glint {
-  stroke: var(--highlight);
-  stroke-width: 1.5;
-  opacity: 0.55;
-}
-
-.meadow-clouds {
-  top: 0.5rem;
-  right: var(--page-gutter);
-  width: 7rem;
-  height: auto;
-}
-
-.cloud {
-  fill: var(--background);
-}
-
-.cloud-far {
-  opacity: 0.85;
-}
-
-.cloud-brush {
-  stroke: var(--surface);
-  stroke-width: 2;
-  stroke-linecap: round;
-  opacity: 0.4;
-}
-
-.wildflower-stem {
-  fill: none;
-  stroke: var(--primary);
-  stroke-width: 1.5;
-}
-
-.wildflower-center {
-  fill: var(--highlight);
-}
-
-.wildflowers-cream {
-  fill: var(--background);
-}
-
-.wildflowers-pink {
-  fill: var(--accent-pink);
-}
-
-.wildflowers-red {
-  fill: var(--accent-red);
-}
-
-.garden-transition {
-  bottom: -1px;
-  left: 0;
-  width: 100%;
-  height: clamp(1.75rem, 3.5vw, 3rem);
-}
-
-.transition-underpainting {
-  fill: var(--secondary);
-}
-
-.transition-paper {
-  fill: var(--background);
-}
-
-.hero-copy {
-  position: relative;
-  z-index: 1;
-}
-
-h1 {
-  font-family: var(--font-heading);
-  font-size: clamp(4.5rem, 10vw, 7.5rem);
-  font-weight: 400;
-  letter-spacing: -0.055em;
-  line-height: 1.08;
-}
-
-.hero-role {
-  margin-top: 1rem;
-  font-size: clamp(1.375rem, 2.4vw, 1.875rem);
-  font-weight: 450;
-  line-height: 1.35;
-  letter-spacing: -0.025em;
-}
-
-.hero-description {
-  max-width: 57ch;
-  margin-top: 1.5rem;
-  font-size: 1.0625rem;
-  line-height: 1.8;
 }
 
 .hero-actions {
@@ -423,19 +355,25 @@ h2 {
   line-height: 1.2;
 }
 
-.about-introduction {
-  max-width: 44ch;
-  font-size: clamp(1.25rem, 2.1vw, 1.5rem);
-  line-height: 1.65;
-  letter-spacing: -0.02em;
+.work-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1.15rem;
+  margin-top: .5rem;
 }
 
-.about-introduction em {
+.work-links a {
+  padding-block: .2rem;
   color: var(--primary);
-  font-family: var(--font-heading);
-  background-image: linear-gradient(transparent 72%, var(--accent-pink) 72%, var(--accent-pink) 94%, transparent 94%);
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
+  font-size: .925rem;
+  font-weight: 600;
+  text-decoration-color: var(--surface);
+}
+
+.work-links a:hover,
+.work-links a:focus-visible {
+  color: var(--accent-red);
+  text-decoration-color: currentColor;
 }
 
 .experience-list {
@@ -479,7 +417,7 @@ h2 {
 }
 
 .experience-row dd {
-  max-width: 50ch;
+  min-width: 0;
   color: var(--text-muted);
 }
 
@@ -499,6 +437,85 @@ h2 {
 }
 
 /* Full CV */
+.about-profile {
+  display: grid;
+  gap: 1.25rem;
+  align-items: start;
+  padding-bottom: 1.75rem;
+  margin-bottom: 1.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-portrait {
+  width: min(100%, 11rem);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: var(--surface);
+}
+
+.about-portrait img,
+.portrait-placeholder {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.portrait-placeholder {
+  display: grid;
+  place-items: center;
+  color: var(--primary);
+  background: linear-gradient(145deg, var(--highlight), var(--surface));
+  font: 400 5rem/1 var(--font-heading);
+}
+
+.about-portrait [hidden] {
+  display: none;
+}
+
+.about-profile-copy {
+  max-width: 44rem;
+}
+
+.about-profile-name {
+  margin-top: .5rem;
+  color: var(--primary);
+  font: 400 1.75rem/1.3 var(--font-heading);
+}
+
+.about-profile-bio {
+  margin-block-start: 1rem;
+}
+
+.about-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.5rem;
+}
+
+.about-links button:disabled {
+  font-family: inherit;
+  font-size: inherit;
+  color: var(--text-muted);
+  opacity: .7;
+  background: var(--background);
+}
+
+.resume-index-label {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+@media (min-width: 40rem) {
+  .about-profile {
+    grid-template-columns: 11rem minmax(0, 1fr);
+    gap: clamp(1.5rem, 4vw, 3rem);
+  }
+}
+
 .resume {
   border-top: 1px solid var(--border);
 }
@@ -523,7 +540,7 @@ h2 {
   margin-top: var(--section-space);
 }
 
-.resume-content h3 {
+.resume-content h2 {
   margin: 0 0 1rem;
   padding-bottom: 0.6rem;
   border-bottom: 1px solid var(--secondary);
@@ -531,15 +548,15 @@ h2 {
   font: 400 clamp(2rem, 3vw, 2.5rem)/1.2 var(--font-heading);
 }
 
-.resume-content h4,
-.resume-content h5 {
+.resume-content h3,
+.resume-content h4 {
   margin: 0;
   color: var(--primary);
   font-size: 1.22rem;
   line-height: 1.4;
 }
 
-.resume-content h5 {
+.resume-content h4 {
   margin-top: 1.25rem;
   font-size: 1.06rem;
 }
@@ -631,28 +648,17 @@ h2 {
 
 @media (min-width: 40rem) {
   .experience-row {
-    grid-template-columns: minmax(9rem, 1fr) 2.5fr;
+    grid-template-columns: 9rem minmax(0, 1fr);
     gap: 1.5rem;
   }
 }
 
 @media (min-width: 56rem) {
-  .hero-copy {
-    width: 60%;
+  .summary-layout {
+    grid-template-columns: 10rem minmax(0, 1fr);
+    gap: 2.5rem;
   }
 
-  .meadow {
-    height: 100%;
-  }
-
-  .meadow-clouds {
-    top: 2rem;
-    right: max(var(--page-gutter), calc((100% - var(--page-width)) / 2));
-    width: 26%;
-    max-width: 25rem;
-  }
-
-  .summary-layout,
   .about-layout {
     grid-template-columns: 1fr 2.4fr;
     gap: 4rem;
@@ -677,11 +683,6 @@ h2 {
     transition: background-color 160ms ease, color 160ms ease;
   }
 
-  /* A short cloud drift settles, leaving the meadow still while visitors read. */
-  .cloud-near {
-    animation: cloud-drift 4s ease-out 1;
-  }
-
   .button-secondary span {
     transition: transform 180ms ease;
   }
@@ -691,10 +692,6 @@ h2 {
     transform: translate(2px, 2px);
   }
 
-  @keyframes cloud-drift {
-    from { transform: translateX(-7px); }
-    to { transform: translateX(0); }
-  }
 }
 
 @media (forced-colors: active) {
@@ -702,9 +699,6 @@ h2 {
     border-color: ButtonText;
   }
 
-  .meadow,
-  .meadow-clouds,
-  .garden-transition,
   .about-edge,
   .wordmark-leaf,
   .small-flower {
@@ -935,15 +929,25 @@ h2 {
   font-weight: 600;
 }
 nav [aria-current] { color: var(--accent-red); }
-#collection h1, .case-study h1 {
+.case-study h1 {
   font-size: clamp(2.2rem, 5vw, 3.6rem);
   color: var(--primary);
   line-height: 1.12;
   letter-spacing: -.035em;
   text-wrap: balance;
 }
-#collection h2 { font-size: clamp(1.85rem, 3vw, 2.4rem); }
-#collection section { margin-top: 2.5rem; }
+#collection h1, #about-title {
+  color: var(--primary);
+}
+#collection, #about.resume {
+  padding-block-start: clamp(1.5rem, 3vw, 2.5rem);
+}
+#collection section:first-of-type { margin-top: 1.25rem; }
+#collection .project-grid,
+#projects .project-grid { margin-top: 1rem; }
+#projects.section-space {
+  padding-block: clamp(1.5rem, 3vw, 2.5rem);
+}
 #collection section + section {
   margin-top: var(--section-space);
   padding-top: 2.5rem;

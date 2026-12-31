@@ -25,7 +25,7 @@
         <nav aria-label="Main navigation">
           <a href="index.html#home">Home</a>
           <a href="projects.html" aria-current="page">Projects</a>
-          <a href="index.html#about">About</a>
+          <a href="about.html">About</a>
           <!-- <a href="#contact">Contact</a> -->
         </nav>
       </div>
@@ -42,7 +42,7 @@
             <article class="project" id="project-camsa-narrative">
               <a class="project-link" href="projects.html?project=camsa-narrative#camsa-narrative" aria-labelledby="title-camsa-narrative year-camsa-narrative">
                 <div class="project-cover"><img loading="lazy" src="assets/camsa-narrative-card.webp" alt="A lung cancer map of Bernalillo County alongside a panel for audience-specific interpretations."></div>
-                <p class="project-type">CAMSA · Aim 2</p>
+                <p class="project-type">Dissertation Project</p>
                 <div class="project-caption">
                   <h3 id="title-camsa-narrative">From Map Patterns to Map Interpretation</h3>
                   <time class="project-year" id="year-camsa-narrative" datetime="2026">2026</time>
@@ -122,12 +122,13 @@
       <article class="case-study page-width" id="camsa-narrative" hidden>
         <header>
           <a class="back-link" href="projects.html#project-camsa-narrative">← All projects</a>
-          <p class="project-type">CAMSA · Aim 2 · <time datetime="2026">2026</time></p>
+          <p class="project-type">Dissertation Project · <time datetime="2026">2026</time></p>
           <h1>From Map Patterns to Map Interpretation</h1>
         </header>
         <div class="project-story">
+          <p>I study how people read <strong>health maps</strong> and understand <strong>regional health risks</strong>. I use <strong>human&ndash;computer interaction (HCI)</strong> methods to design and evaluate maps for health professionals and the public.</p>
           <p>When two ZIP codes have very different cancer rates, what does that tell someone who lives there? A map can show a pattern across areas. It cannot tell a reader their individual risk or explain what caused that pattern.</p>
-          <p>In Aim 2 of my CAMSA research, I’m developing a way to explain mapped estimates to different audiences. The workflow starts with Bayesian cancer estimates. Spatial analysis turns those estimates into structured evidence, which a large language model uses to draft an interpretation for human review.</p>
+          <p>In this dissertation project, I’m developing a way to explain mapped estimates to different audiences. The workflow starts with Bayesian cancer estimates. Spatial analysis turns those estimates into structured evidence, which a large language model uses to draft an interpretation for human review.</p>
           <figure><img src="assets/camsa-narrative.png" loading="lazy" alt="A lung cancer map of Bernalillo County alongside a panel for audience-specific interpretations."><figcaption>Age-adjusted lung cancer incidence in Bernalillo County, New Mexico, 2019–2023. The interpretation panel sits beside the map so readers can check the text against the mapped estimates.</figcaption></figure>
           <h2>One map, three audiences</h2>
           <p>These excerpts from my poster show how the interpretation of the same map changes with the reader.</p>
@@ -138,7 +139,12 @@
           </dl>
           <p class="methods">Bayesian estimates · Spatial analysis · LLM narratives · Human review</p>
           <div class="resources">
-            <a href="assets/camsa-narrative.png" target="_blank" rel="noopener">Open full image</a><a href="assets/CAMSA%20narrative.pdf" target="_blank" rel="noopener">View research poster (PDF)</a></div>
+            <a href="assets/CAMSA%20narrative.pdf" target="_blank" rel="noopener">View research poster (PDF)</a>
+          </div>
+          <div class="related">
+            <h2>Conference paper</h2>
+            <p><strong>Cai, J.</strong>, &amp; Koylu, C. (September 2026). Toward Supporting Public Interpretation of Small-Area Cancer Maps through an Agentic Narrative Generation Workflow. Workshop of the ICA Commissions on GeoAI, St. Louis, MO. <a href="https://gitlab.com/ica-gen/workshop-proceedings/-/raw/main/ica-gen-downloads/ica-gen/workshop2026/CaGIS_2026_paper_91_final.pdf" target="_blank" rel="noopener">Read paper (PDF)</a></p>
+          </div>
         </div>
         <div class="case-end">
           <div><span>Related Research</span><a href="projects.html?project=camsa#camsa">CAMSA · Cancer mapping →</a></div>
@@ -160,7 +166,6 @@
           <p>Users can select a cancer type, outcome and time period, then hover over an area to see its estimate. The map, plain-language explanation and sortable table offer three ways to read the same data.</p>
           <p class="methods">Web GIS · User-centered design · Focus groups · Data visualization</p>
           <div class="resources">
-            <a href="assets/camsa.png" target="_blank" rel="noopener">Open full image</a>
             <a href="https://shri.public-health.uiowa.edu/camsa/" target="_blank" rel="noopener">Open CAMSA</a>
           </div>
           <div class="related">
@@ -179,7 +184,7 @@
           </div>
         </div>
         <div class="case-end">
-          <div><span>Related Research</span><a href="projects.html?project=camsa-narrative#camsa-narrative">CAMSA · Aim 2 →</a></div>
+          <div><span>Related Research</span><a href="projects.html?project=camsa-narrative#camsa-narrative">Dissertation Project →</a></div>
           <a href="projects.html">View all projects →</a>
         </div>
       </article>
@@ -223,7 +228,7 @@
           <p>I received eight valid responses to a questionnaire about the multivariate map. Participants could identify areas of elevated nitrate exposure and cancer risk. Only one could determine how clinical care rankings varied across areas with elevated nitrate levels. Based on this feedback, I proposed moving the clinical care ranking to a separate control.</p>
           <p class="methods">Choropleth maps · Small multiples · Bivariate mapping · Parallel coordinates · User study</p>
           <div class="resources">
-            <a href="assets/GEOG5540 Geographic Visualization final project/Jinyi Cai - Final Paper - GeoViz.docx" download>Download final paper (Word)</a>
+            <a href="assets/GEOG5540 Geographic Visualization final project/Jinyi Cai - Final Paper - GeoViz.pdf" download>Download final paper (PDF)</a>
             <a href="assets/GEOG5540 Geographic Visualization final project/files/conceptual framework.png" target="_blank" rel="noopener">View conceptual framework</a>
           </div>
           <div class="related">
@@ -254,7 +259,6 @@
           <p>The application opens with a guided story. In the visualization, readers can change the day and hour and compare commercial, residential, recreation, transportation and manufacturing districts.</p>
           <p class="methods">Twitter Streaming API · NLTK · LSTM · Mixed-effects modeling · Mapbox GL JS · D3.js</p>
           <div class="resources">
-            <a href="assets/nyc.png" target="_blank" rel="noopener">Open full image</a>
             <a href="https://user-images.githubusercontent.com/21276755/199408682-89ec07d4-f8b8-442c-b3c9-273ca817199b.jpg" target="_blank" rel="noopener">View capstone poster</a>
           </div>
         </div>
@@ -301,8 +305,7 @@
           <p>When a reader submits the filters, JavaScript sends an AJAX request to a PHP script. The script runs a SQL query and returns the matching records, updating the results on the page.</p>
           <p class="methods">Database design · SQL · PHP · JavaScript · AJAX</p>
           <div class="resources">
-            <a href="assets/reading-search.png" target="_blank" rel="noopener">Open full image</a>
-            <a href="assets/Spatial Database Final Project Reading Search Application.docx" download>Download project report (Word)</a>
+            <a href="assets/Spatial Database Final Project Reading Search Application.pdf" download>Download project report (PDF)</a>
           </div>
         </div>
         <div class="case-end">

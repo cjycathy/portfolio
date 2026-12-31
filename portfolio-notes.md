@@ -1,6 +1,12 @@
 # Joyce’s portfolio
 
-## Approved direction
+## Current home banner
+
+The opening section of index.html pairs Joyce’s greeting, GIS experience and career goal with her Northern Virginia street map. What I Do follows the first screen, before Featured Projects. Each .work-links group in index.html links to relevant case studies using the same URLs as the project cards.
+
+Keep assets/banner2.png as the full-resolution source. When replacing the map, also refresh assets/banner2-800.webp and assets/banner2-1600.webp at their named widths. The picture element chooses a size for the display. In style.css, .hero sets the warm paper gradient and .hero-location img softens the perimeter. Below 48rem the figure follows the introduction.
+
+## Previous meadow design
 
 The design is a quiet, forest-inspired editorial page. Joyce’s name is the
 primary heading, followed immediately by “GIS developer and researcher.”
@@ -42,10 +48,10 @@ The name, role and paragraphs keep a plain dark-green reading background.
 
 | CSS variable | Color | Purpose |
 | --- | --- | --- |
-| `--primary` | `#204D20` | Hero background, headings and dark green text |
+| `--primary` | `#204D20` | Headings and dark green text |
 | `--secondary` | `#628548` | Decorative foliage |
 | `--surface` | `#AFBA91` | Decorative foliage and button borders |
-| `--background` | `#F8F6EB` | Page background and hero text |
+| `--background` | `#F8F6EB` | Page background and banner edges |
 | `--accent-blue` | `#4B5478` | Expertise marker and keyboard focus |
 | `--accent-red` | `#982F30` | Small floral details and section rule |
 | `--accent-pink` | `#EDD1C3` | Decorative flower |
@@ -68,7 +74,7 @@ Body text and supporting text are at least 1rem; browser zoom remains enabled.
 
 The projects page uses vanilla JavaScript to display a case study from the project query parameter. Fragment links also work without JavaScript.
 Optional movement includes smooth anchor scrolling, short button color/arrow
-transitions and one small four-second cloud drift on page load.
+transitions.
 There is no looping animation or moving background. All motion is limited to
 users who have not requested reduced motion; the default decoration is static.
 
@@ -307,9 +313,8 @@ Peer Mentorship Program, School of Earth, Environment and Sustainability, Univer
 - All interactive links have visible focus and comfortable touch areas.
 - Anchor and focus offsets leave room below the sticky header.
 - The name can use the available width; it has no forced line break.
-- The hero has no full-screen minimum height. Its height follows its content.
-- Below 56rem, sections use one reading column and the About margin plant is
-  omitted. The meadow becomes a shallow strip and the clouds become smaller.
+- The hero fills the viewport below the header and can grow to fit larger text or stacked content.
+- Below 56rem the summary uses one column and hides the margin plant. The banner stacks below 48rem.
 - Experience rows stack below 40rem. Longer text grows naturally.
 - Decorative SVGs are hidden from assistive technology and cannot receive focus.
 - Future meaningful images need alt text; decorative images should use empty alt.

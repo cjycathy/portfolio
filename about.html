@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn about Joyce’s GIS skills, education, professional experience, publications and research.">
+    <meta name="theme-color" content="#204D20">
+    <title>About — Joyce</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="page-width header-inner">
+        <a class="wordmark" href="index.html#home" aria-label="Joyce, home">
+          <svg class="wordmark-leaf" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path d="M7 25C2 13 12 5 26 5c0 13-6 22-19 20Z"/>
+            <path class="leaf-vein" d="M5 28 21 11"/>
+          </svg>
+          Joyce<span aria-hidden="true">.</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="index.html#home">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="about.html" aria-current="page">About</a>
+          <!-- <a href="#contact">Contact</a> -->
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section id="about" class="resume section-space" aria-labelledby="about-title">
+        <div class="page-width about-profile">
+          <div class="about-portrait">
+            <img src="assets/portrait.png" alt="Joyce" width="240" height="300" onerror="this.hidden = true; this.nextElementSibling.hidden = false;">
+            <div class="portrait-placeholder" role="img" aria-label="Portrait placeholder" hidden>J</div>
+          </div>
+          <div class="about-profile-copy">
+            <span class="section-rule" aria-hidden="true"></span>
+            <h1 id="about-title">About</h1>
+            <p class="about-profile-name">Joyce</p>
+            <p class="about-profile-bio">I’m a Ph.D. student at the University of Iowa. My dissertation explores how health maps can help public health professionals and the public understand regional differences in cancer risk. I use human–computer interaction methods to design and evaluate ways of explaining what a map shows and how to interpret it.</p>
+            <p class="about-profile-bio">Before starting my Ph.D., I worked in GIS development for building asset management. That experience still shapes how I approach research: I care about how maps are built and how people use them.</p>
+            <div class="about-links">
+              <a class="button-primary" href="assets/CV_2026.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+              <button class="button-primary" type="button" disabled>LinkedIn</button>
+            </div>
+          </div>
+        </div>
+        <div class="page-width about-layout">
+          <div class="resume-index">
+            <span class="section-rule" aria-hidden="true"></span>
+            <p class="resume-index-label">On this page</p>
+            <nav aria-label="About sections">
+              <a href="#skills">Skills</a>
+              <a href="#education">Education</a>
+              <a href="#experiences">Experiences</a>
+              <a href="#patents">Patents</a>
+              <a href="#publications">Publications</a>
+              <a href="#presentations">Conference Presentations</a>
+              <a href="#awards">Honors &amp; Awards</a>
+              <a href="#volunteer">Volunteer Experience</a>
+            </nav>
+          </div>
+          <div class="resume-content">
+            <section id="skills">
+              <h2>Skills</h2>
+              <ul class="skills">
+                <li><strong>GIS &amp; Spatial Analytics:</strong> ArcGIS Pro, ArcMap, QGIS, ENVI, GeoDa; Python (ArcPy, PyQGIS, PySAL, multiprocessing), R; spatial regression, spatial interpolation, suitability modeling, kernel density estimation, hot spot analysis</li>
+                <li><strong>WebGIS &amp; Software Development:</strong> JavaScript (ArcGIS API for JavaScript, Mapbox GL JS, Leaflet, D3.js), Vue.js, Angular, Git, Observable notebook, 3D visualization and BIM integration (glTF, 3D Tiles)</li>
+                <li><strong>Product Design &amp; Software Quality:</strong> Requirements analysis, prototyping, user-centered design (UCD), usability evaluation; software testing, debugging, technical documentation</li>
+                <li><strong>Generative AI:</strong> Large language models (LLMs), prompt engineering, retrieval augmented generation (RAG)</li>
+                <li><strong>Databases &amp; Geospatial Services:</strong> PostgreSQL(PostGIS), GeoServer, TileServer, WMS, WFS, WMTS, vector tiles, MBTiles</li>
+              </ul>
+            </section>
+
+            <section id="education">
+              <h2>Education</h2>
+              <article>
+                <h3>Ph.D. in Geographic Information Science and Cartography</h3>
+                <p class="dates">Sep. 2023 – Dec. 2027 (expected)</p>
+                <p class="organization">University of Iowa, School of Earth, Environment and Sustainability, Iowa City, IA</p>
+                <!-- TODO Dissertation -->
+                <!-- <p>Dissertation: TITLE</p> -->
+              </article>
+              <article>
+                <h3>M.S. in Geospatial Information Science</h3>
+                <p class="dates">Sep. 2018 – Dec. 2019</p>
+                <p class="organization">University of Maryland, Department of Geographical Sciences, College Park, MD</p>
+                <!-- TODO Capstone -->
+                <p>Capstone project: Spatio Analysis</p>
+              </article>
+              <article>
+                <h3>B.S. in Physical Geography, Resources and Environment</h3>
+                <p class="dates">Sep. 2014 – May 2018</p>
+                <p class="organization">Guangzhou University, School of Geographical Sciences, Guangzhou, China</p>
+              </article>
+              <article>
+                <h3>B.A. in English, Dual Degree</h3>
+                <p class="dates">Sep. 2015 – May 2017</p>
+                <p class="organization">Guangzhou University, School of Foreign Studies, Guangzhou, China</p>
+              </article>
+            </section>
+
+            <section id="experiences">
+              <h2>Experiences</h2>
+              <article>
+                <h3>Doctoral Researcher (Dissertation)</h3>
+                <p class="dates">Jul. 2026 – present</p>
+                <p class="organization">School of Earth, Environment and Sustainability, University of Iowa, Iowa City, IA</p>
+                <ul>
+                  <li>Developed a design framework based on UCD to guide the interactive map design for small-area cancer estimates for public health professionals and researchers</li>
+                  <li>Developing an agentic LLM workflow using RAG to generate map summaries in plain language</li>
+                </ul>
+              </article>
+              <article>
+                <h3>Graduate Consultant (Spatial Statistics)</h3>
+                <p class="dates">Sep. 2026 – present</p>
+                <p class="organization">Center for Social Science Innovation, University of Iowa, Iowa City, IA</p>
+                <ul>
+                  <li>Designed and delivered a spatial data science workshop using Python notebooks and environmental health case studies</li>
+                  <li>Provided statistical consulting and conducted sensitivity analyses to assess research findings and support quality assurance</li>
+                </ul>
+              </article>
+              <article>
+                <h3>Research Assistant (Spatial Data Analysis)</h3>
+                <p class="dates">Aug. 2023 – Dec. 2023; Aug. 2024 – Dec. 2025; May. 2026 – Aug. 2026; </p>
+                <p class="organization">Center for Health Effects of Environmental Contamination, University of Iowa, Iowa City, IA</p>
+                <ul>
+                  <li>Applied spatial statistical and GeoAI methods, including spatial autocorrelation, MGWR, XGBoost with SHAP and Self-Organizing Map to examine relationships between social vulnerability and environmental exposure</li>
+                  <li>Developed spatial analysis workflows in Python to investigate associations between the application of 85 pesticide compounds and cancer incidence rate</li>
+                  <li>Authored 2 first-author manuscripts for peer-reviewed journals and presented research findings at 3 academic conferences</li>
+                  <li>Collaborated with researchers and experts in environmental science, epidemiology, and cancer surveillance</li>
+                </ul>
+              </article>
+              <article>
+                <h3>Teaching Assistant (GIS &amp; Geovisualization)</h3>
+                <p class="organization">School of Earth, Environment, and Sustainability, University of Iowa, Iowa City, IA</p>
+                <h4>Foundations of GIS</h4>
+                <p class="dates">Jan. 2024 – May 2024; Aug. 2026 – Dec 2026</p>
+                <ul>
+                  <li>Taught ArcGIS Pro lab sessions for 30–50 students, covering cartographic design, spatial data processing, raster analysis, and suitability modeling</li>
+                  <li>Validated and updated tutorials for new ArcGIS Pro functionality, evaluated assignments, and provided map design feedback</li>
+                </ul>
+                <h4>Geographic Visualization</h4>
+                <p class="dates">Jan. 2026 – May 2026</p>
+                <ul>
+                  <li>Developed and updated Observable notebook tutorials in D3.js for thematic mapping and led lab sessions for 25 students</li>
+                </ul>
+              </article>
+              <article>
+                <h3>Research Assistant (WebGIS Development &amp; UCD), NIH-Funded Project</h3>
+                <p class="dates">May 2024 – Aug. 2024</p>
+                <p class="organization">Department of Biostatistics, University of Iowa, Iowa City, IA</p>
+                <ul>
+                  <li>Developed an interactive cancer mapping application to address the needs of public health professionals and researchers</li>
+                  <li>Participated in 3 focus groups and refined application functionality and usability based on user feedback</li>
+                  <li>Assisted in deploying the application on the Iowa Cancer Registry and New Mexico Tumor Registry website, with the Iowa deployment recording approximately 6,700 active users in 2026</li>
+                </ul>
+              </article>
+              <article>
+                <h3>Research Assistant (AI Education Curriculum Design)</h3>
+                <p class="dates">Apr. 2023 – Aug. 2023</p>
+                <p class="organization">Institute of Space and Earth Information Science, Chinese University of Hong Kong, Hong Kong</p>
+                <ul>
+                  <li>Designed AI and sustainability curriculum for an education program targeting 238 secondary schools in Hong Kong</li>
+                  <li>Developed Python tutorials integrating satellite imagery and GeoAI for practical learning activities</li>
+                </ul>
+              </article>
+              <article>
+                <h3>GIS Developer</h3>
+                <p class="dates">May 2020 – Apr. 2023</p>
+                <p class="organization">Augur Intelligence Technology Ltd., Guangzhou, China</p>
+                <h4>WebGIS Development &amp; Software Testing</h4>
+                <ul>
+                  <li>Collaborated with product managers to analyze client requirements and design application functionality</li>
+                  <li>Developed the front end of 7 geospatial applications, including web and mobile interfaces, 2D and 3D dashboards, and system administration portals, using Git for version control</li>
+                  <li>Collaborated with QA engineers to reproduce, diagnose, and fix software bugs</li>
+                </ul>
+                <h4>Geospatial Data Processing &amp; Analytics</h4>
+                <ul>
+                  <li>Automated the generation of synthetic geospatial datasets to support system performance and scalability testing</li>
+                  <li>Optimized Python geospatial workflows (IDW interpolation, hot spot analysis, KDE) with parallel computing to process 10 million building features.</li>
+                  <li>Published and maintained geospatial web services using GeoServer and TileServer</li>
+                  <li>Developed BIM data processing workflows for web visualization using glTF and 3D Tiles</li>
+                </ul>
+                <h4>Technical Documentation &amp; Innovation</h4>
+                <ul>
+                  <li>Documented software functionality and configuration procedures</li>
+                  <li>Led and supported the preparation of 4 software patent applications</li>
+                </ul>
+              </article>
+            </section>
+
+            <section id="patents">
+              <h2>Patents</h2>
+              <ul>
+                <li><strong>Cai, J.</strong>, Chen, S., Chen, M., Li, D., Su, J., Xie, Q., &amp; Deng, M. (2026). Method for Lightweight Construction and Rendering of BIM Models through Level of Detail for Web-Based Visualization. Chinese Patent Publication No. <a href="https://patents.google.com/patent/CN114283231A/en?oq=CN114283231A">CN114283231A</a>.</li>
+                <li>Li, D., Deng, M., <strong>Cai, J.</strong>, Xie, Q., Fang, Y., Chen, M. (2026). 3D Building Model Rendering and Geospatial Positioning in Web GIS. Chinese Patent Publication No. CN115496847B.</li>
+                <li>Chen, M., Kong, X., Deng, M., <strong>Cai, J.</strong>, Liang, N., &amp; Huang, G. (2026). Method and System for Visualizing and Assessing Risks and Hazards in Large Numbers of Buildings. Chinese Invention Patent No. <a href="https://patents.google.com/patent/CN116523378A/en?oq=CN116523378A">CN116523378A</a>.</li>
+                <li>Wang, J., Deng, M., <strong>Cai, J.</strong>, Fang, Y., Chen, M., Su, J., &amp; Xie, Q. (2025). Method, System, and Storage Medium for Generating Hierarchical Level-of-Detail Models Based on Semantic Segmentation of BIM Components. Chinese Invention Patent No. <a href="https://patents.google.com/patent/CN115270237B/en?oq=CN115270237B">CN115270237B</a>.</li>
+              </ul>
+            </section>
+
+            <section id="publications">
+              <h2>Publications</h2>
+              <ul>
+                <li>Gerdes, E. O. W., <strong>Cai, J.</strong>, Mahoney, C., Brown, G. D., Clark, J., Charlton, M. E., Koylu, C., Roberts, E. K., McKelvey, B. A., Wiggins, C. L., Meisner, A. W., Christian, W. J., Huang, B., Smith, M. J., Oleson, J. J., &amp; Nash, S. H. (2026). Estimating Small Area Statistics and Developing a Novel Mapping Tool to Display Them Using a User-Centered Design Process. <em>JCO Clinical Cancer Informatics</em>, 10(2), e2500139. <a href="https://doi.org/10.1200/CCI-25-00139">https://doi.org/10.1200/CCI-25-00139</a></li>
+                <li><strong>Cai, J.</strong>, Wissler Gerdes, E. O., Mahoney, C., Brown, G. D., Clark, J., Charlton, M. E., Roberts, E. K., McKelvey, B. A., Wiggins, C. L., Meisner, A. W., Christian, W. J., Huang, B., Oleson, J. J., Nash, S. H., &amp; Koylu, C. (2025). Understanding Users in Small Area Cancer Mapping: Insights from the Early Stages of a User-Centered Design Process. <em>Advances in Cartography and GIScience of the ICA</em>, 5, 1–8. <a href="https://doi.org/10.5194/ica-adv-5-7-2025">https://doi.org/10.5194/ica-adv-5-7-2025</a></li>
+                <li><strong>Cai, J.</strong>, Kwan, M.-P., Hou, C., Liu, D., &amp; Yam, Y. (2023). Curriculum Design of Artificial Intelligence and Sustainability in Secondary School. <em>I-GUIDE Forum</em>. <a href="https://doi.org/10.5703/1288284317666">https://doi.org/10.5703/1288284317666</a></li>
+                <li>Nwajiaku, C., Koylu, C., &amp; <strong>Cai, J.</strong> (2026). Roots &amp; Migrants: A user-centered design of an interactive mapping platform for teaching and learning historical population dynamics in the U.S. <em>Cartography and Geographic Information Science</em>, <em>0</em>(0), 1–16. <a href="https://doi.org/10.1080/15230406.2026.2729303">https://doi.org/10.1080/15230406.2026.2729303</a></li>
+              </ul>
+            </section>
+
+            <section id="presentations">
+              <h2>Conference Presentations</h2>
+              <ul>
+                <li><strong>Cai, J.</strong>, &amp; Koylu, C. (September 2026). Toward Supporting Public Interpretation of Small-Area Cancer Maps through an Agentic Narrative Generation Workflow. Workshop of the ICA Commissions on GeoAI, St. Louis, MO. <a href="https://gitlab.com/ica-gen/workshop-proceedings/-/raw/main/ica-gen-downloads/ica-gen/workshop2026/CaGIS_2026_paper_91_final.pdf" target="_blank" rel="noopener">Read paper (PDF)</a></li>
+                <li><strong>Cai, J.</strong>, &amp; Koylu, C. (October 2025). A User-Centered Design Process for Small Area Cancer Mapping. North American Cartographic Information Society Annual Meeting, Louisville, KY.</li>
+                <li><strong>Cai, J.</strong>, Wissler Gerdes, E. O., Mahoney, C., Brown, G. D., Clark, J., Charlton, M. E., Roberts, E. K., McKelvey, B. A., Wiggins, C. L., Meisner, A. W., Christian, W. J., Huang, B., Oleson, J. J., Nash, S. H., &amp; Koylu, C. (August 2025). Understanding Users in Small Area Cancer Mapping: Insights from the Early Stages of a User-Centered Design Process. 32nd International Cartographic Conference, Vancouver, Canada.</li>
+                <li><strong>Cai, J.</strong>, Koylu, C., Tate, E., Cwiertny, D. (September 2024). Social Vulnerability and Exposure to Private Well Nitrate Contamination in Iowa. Iowa Water Conference, Iowa City, IA.</li>
+                <li><strong>Cai, J.</strong>, Koylu, C., Tate, E., &amp; Cwiertny, D. (June 2024). Social Vulnerability and Health Impact of Well Nitrate Contamination Exposure in Iowa: An Interpretable Machine Learning Approach. CaGIS and UCGIS Symposium, Columbus, OH.</li>
+                <li><strong>Cai, J.</strong>, Kwan, M.-P., Hou, C., Liu, D., &amp; Yam, Y. (October 2023). Curriculum Design of Artificial Intelligence and Sustainability in Secondary School. I-GUIDE Forum, New York, NY.</li>
+              </ul>
+            </section>
+
+            <section id="awards">
+              <h2>Honors &amp; Awards</h2>
+              <ul class="awards">
+                <li>Graduate College Post-Comprehensive Research Fellowship <span class="dates">Oct. 2026</span></li>
+                <li>North American Cartographic Information Society Student Travel Grant <span class="dates">Oct. 2025</span></li>
+                <li>Cartography and Geographic Information Science International Conference Grant <span class="dates">Mar. 2025</span></li>
+                <li>Center for Global and Regional Environmental Research Graduate Student Conference Travel Award <span class="dates">Sep. 2024</span></li>
+                <li>I-GUIDE Summer School Travel Grant and Winning Team <span class="dates">Aug. 2024</span></li>
+                <li>International Cartographic Association Scholarship <span class="dates">Jun. 2024</span></li>
+                <li>Graduate College Scholarship, University of Iowa <span class="dates">Aug. 2023</span></li>
+                <li>Outstanding Employee Award, Augur Intelligence Technology Ltd. <span class="dates">Jan. 2022</span></li>
+                <li>College Scholarship, Guangzhou University <span class="dates">2015, 2016, 2017</span></li>
+              </ul>
+            </section>
+
+            <section id="volunteer">
+              <h2>Volunteer Experience</h2>
+              <article>
+                <h3>Open Science Team Member</h3>
+                <p class="dates">Dec. 2023 – Aug. 2024</p>
+                <p class="organization">Science Core Heuristics for Open Science Outcomes in Learning, NASA Transform to Open Science Training Initiative</p>
+                <ul>
+                  <li>Reviewed curriculum materials and provided feedback to improve their clarity and usability for students and researchers learning reproducible data science workflows.</li>
+                  <li>Completed open science training and participated in workshops supporting NASA's Transform to Open Science initiative.</li>
+                </ul>
+              </article>
+              <article>
+                <h3>Mentor</h3>
+                <h4>Secondary Student Training Program, University of Iowa</h4>
+                <p class="dates">Jun. 2024 – Aug. 2024</p>
+                <ul>
+                  <li>Mentored two high school students in applying spatial analysis methods and contributing to ongoing research projects</li>
+                </ul>
+                <h4>Peer Mentorship Program, School of Earth, Environment and Sustainability, University of Iowa</h4>
+                <p class="dates">Sep. 2026 – present</p>
+                <ul>
+                  <li>Mentored two new graduate students in navigating graduate school, and accessing research resources</li>
+                </ul>
+              </article>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="page-width footer-inner">
+        <p class="footer-name">Joyce<span aria-hidden="true">.</span></p>
+        <!-- TODO Contact -->
+        <!-- <a href="mailto:EMAIL">EMAIL</a> -->
+        <!-- <a href="tel:PHONE">PHONE</a> -->
+        <a href="#main-content">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>
