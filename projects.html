@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore Joyce’s research and earlier work in GIS, map interpretation and geographic visualization.">
+    <meta name="description" content="Explore Jinyi’s interactive maps, publications and patents in GIS, health mapping and building visualization.">
     <meta name="theme-color" content="#204D20">
-    <title>Projects — Joyce</title>
+    <title>Projects — Jinyi</title>
     <link rel="stylesheet" href="style.css">
     <script defer src="script.js"></script>
     <noscript><style>.case-study:target { display: block; } main:has(.case-study:target) #collection { display: none; }</style></noscript>
@@ -15,12 +15,12 @@
 
     <header class="site-header">
       <div class="page-width header-inner">
-        <a class="wordmark" href="index.html#home" aria-label="Joyce, home">
+        <a class="wordmark" href="index.html#home" aria-label="Jinyi, home">
           <svg class="wordmark-leaf" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
             <path d="M7 25C2 13 12 5 26 5c0 13-6 22-19 20Z"/>
             <path class="leaf-vein" d="M5 28 21 11"/>
           </svg>
-          Joyce<span aria-hidden="true">.</span>
+          Jinyi Cai<span aria-hidden="true">.</span>
         </a>
         <nav aria-label="Main navigation">
           <a href="index.html#home">Home</a>
@@ -36,8 +36,14 @@
         <div class="page-width">
           <span class="section-rule" aria-hidden="true"></span>
           <h1>Projects</h1>
-          <section aria-labelledby="research-title">
-            <h2 id="research-title">Research &amp; Development</h2>
+          <nav class="project-filter" aria-label="Project categories">
+            <a href="projects.html">All</a>
+            <a href="?category=interactive-maps">Interactive Maps &amp; Applications</a>
+            <a href="?category=publications">Publications</a>
+            <a href="?category=patents">Patents</a>
+          </nav>
+          <section id="interactive-maps" aria-labelledby="research-title">
+            <h2 id="research-title">Interactive Maps &amp; Applications</h2>
             <div class="project-grid">
             <article class="project" id="project-camsa-narrative">
               <a class="project-link" href="projects.html?project=camsa-narrative#camsa-narrative" aria-labelledby="title-camsa-narrative year-camsa-narrative">
@@ -54,13 +60,14 @@
             <article class="project" id="project-camsa">
               <a class="project-link" href="projects.html?project=camsa#camsa" aria-labelledby="title-camsa year-camsa">
                 <div class="project-cover"><img loading="lazy" src="assets/camsa-card.webp" alt="Iowa colorectal cancer incidence map with filters and a table of small-area estimates."></div>
-                <p class="project-type">NIH-Funded Research</p>
+                <p class="project-type">NIH-Funded Research Project</p>
                 <div class="project-caption">
-                  <h3 id="title-camsa">CAMSA</h3>
+                  <h3 id="title-camsa">Cancer Analytics and Maps for Small Areas</h3>
                   <time class="project-year" id="year-camsa" datetime="2024">2024</time>
                 </div>
                 <p class="project-summary">An interactive cancer mapping application designed to support public health professionals and researchers.</p>
               </a>
+              <a class="map-launch" href="https://shri.public-health.uiowa.edu/camsa/" target="_blank" rel="noopener">Open CAMSA ↗</a>
             </article>
 
             <article class="project" id="project-iowa">
@@ -73,12 +80,9 @@
                 </div>
                 <p class="project-summary">An interactive geovisualization project exploring nitrate exposure, social vulnerability and health risks in Iowa.</p>
               </a>
+              <a class="map-launch" href="projects.html?project=groundwater#iowa-maps">Explore five visualizations →</a>
             </article>
-          </div>
-          </section>
-          <section aria-labelledby="earlier-title">
-            <h2 id="earlier-title">Earlier Work</h2>
-            <div class="project-grid">
+
             <article class="project" id="project-nyc">
               <a class="project-link" href="projects.html?project=nyc#nyc" aria-labelledby="title-nyc year-nyc">
                 <div class="project-cover"><img loading="lazy" src="assets/nyc-card.webp" alt="Three-dimensional columns showing sentiment scores across New York City."></div>
@@ -115,6 +119,86 @@
               </a>
             </article>
           </div>
+          </section>
+          <section id="publications" aria-labelledby="publications-title">
+            <h2 id="publications-title">Publications</h2>
+            <article class="research-entry">
+              <div><time datetime="2026">2026</time><span>ICA GeoAI Workshop</span></div>
+              <div>
+                <h3><a href="https://gitlab.com/ica-gen/workshop-proceedings/-/raw/main/ica-gen-downloads/ica-gen/workshop2026/CaGIS_2026_paper_91_final.pdf" target="_blank" rel="noopener">Toward Supporting Public Interpretation of Small-Area Cancer Maps through an Agentic Narrative Generation Workflow <span aria-hidden="true">↗</span></a></h3>
+                <p>A legend can explain a color, but what does the pattern mean for a particular community? This paper explores how an AI workflow can turn local cancer estimates and their uncertainty into explanations for people reading a map.</p>
+                <p class="application-note"><span>Related application</span> <a class="related-project" href="projects.html?project=camsa-narrative#camsa-narrative">Dissertation Project →</a></p>
+              </div>
+            </article>
+            <article class="research-entry" id="small-area-estimates">
+              <div><time datetime="2026">2026</time><span>JCO Clinical Cancer Informatics</span></div>
+              <div>
+                <h3><a href="https://doi.org/10.1200/CCI-25-00139" target="_blank" rel="noopener">Estimating Small Area Statistics and Developing a Novel Mapping Tool to Display Them Using a User-Centered Design Process <span aria-hidden="true">↗</span></a></h3>
+                <p>A Bayesian model draws on data from nearby areas and multiple years to estimate local cancer risk. Interactive maps let readers explore where incidence is high and how patterns vary by sex, race and ethnicity.</p>
+                <p class="application-note"><span>Related application</span> <a class="related-project" href="projects.html?project=camsa#camsa">CAMSA →</a></p>
+              </div>
+            </article>
+            <article class="research-entry" id="roots-migrants">
+              <div><time datetime="2026">2026</time><span>Cartography and Geographic Information Science</span></div>
+              <div>
+                <h3><a href="https://doi.org/10.1080/15230406.2026.2729303" target="_blank" rel="noopener">Roots &amp; Migrants: A user-centered design of an interactive mapping platform for teaching and learning historical population dynamics in the U.S. <span aria-hidden="true">↗</span></a></h3>
+                <p>High school teachers and students helped design a mapping platform and classroom activities in two workshops. The maps help students explore population change and recognize where gaps in historical records limit what they can infer.</p>
+              </div>
+            </article>
+            <article class="research-entry" id="camsa-users">
+              <div><time datetime="2025">2025</time><span>Advances in Cartography and GIScience of the ICA</span></div>
+              <div>
+                <h3><a href="https://doi.org/10.5194/ica-adv-5-7-2025" target="_blank" rel="noopener">Understanding Users in Small Area Cancer Mapping: Insights from the Early Stages of a User-Centered Design Process <span aria-hidden="true">↗</span></a></h3>
+                <p>Interviews, focus groups and surveys revealed five ways people want to use cancer maps. They want to explore cancer burden, identify disparities, examine risk factors, run their own analyses and share findings with others.</p>
+                <p class="application-note"><span>Related application</span> <a class="related-project" href="projects.html?project=camsa#camsa">CAMSA →</a></p>
+              </div>
+            </article>
+            <article class="research-entry" id="iowa-well-nitrate">
+              <div><time datetime="2024">2024</time><span>CaGIS &amp; UCGIS Symposium &middot; Conference Paper</span></div>
+              <div>
+                <h3><a href="https://cartogis.org/docs/conferences/CaGIS_UCGIS_2024/Research%20Paper/CAGIS-UCGIS-2024_paper_54.pdf" target="_blank" rel="noopener">Social Vulnerability and Health Exposure to Well Nitrate Contamination in Iowa: An Interpretable Machine Learning Approach <span aria-hidden="true">&#8599;</span></a></h3>
+                <p>Which communities face higher colorectal cancer risk in areas of Iowa with elevated nitrate levels in well water? The study used SHAP to interpret an XGBoost model and identified housing cost burden and lower educational attainment as important predictors. The association with housing cost burden was especially pronounced in southwestern Iowa.</p>
+                <p class="application-note"><span>Related application</span> <a class="related-project" href="projects.html?project=groundwater#groundwater">Groundwater Contamination in Iowa &rarr;</a></p>
+              </div>
+            </article>
+            <article class="research-entry">
+              <div><time datetime="2023">2023</time><span>I-GUIDE Forum</span></div>
+              <div>
+                <h3><a href="https://doi.org/10.5703/1288284317666" target="_blank" rel="noopener">Curriculum Design of Artificial Intelligence and Sustainability in Secondary School <span aria-hidden="true">↗</span></a></h3>
+                <p>Five modules introduce students to AI through sustainability questions. Students practice computational thinking as they work through problems and use systems thinking to understand how parts of a sustainability challenge interact.</p>
+              </div>
+            </article>
+          </section>
+          <section id="patents" aria-labelledby="patents-title">
+            <h2 id="patents-title">Patents</h2>
+            <article class="research-entry" id="CN115496847B">
+              <div><time datetime="2026">2026</time><span>CN115496847B</span></div>
+              <div>
+                <h3><a href="https://patents.google.com/patent/CN115496847B/en" target="_blank" rel="noopener">3D Building Model Rendering and Geospatial Positioning in Web GIS <span aria-hidden="true">↗</span></a></h3>
+                <p>The method renders a map and 3D buildings on a shared canvas. It synchronizes the two camera views and uses longitude, latitude and elevation to keep buildings aligned with the map.</p>
+              </div>
+            </article>
+            <article class="research-entry" id="CN116523378B">
+              <div><time datetime="2026">2026</time><span>CN116523378B</span></div>
+              <div>
+                <h3><a href="https://patents.google.com/patent/CN116523378B/en" target="_blank" rel="noopener">Method and System for Visualizing and Assessing Risks and Hazards in Large Numbers of Buildings <span aria-hidden="true">↗</span></a></h3>
+                <p>The system scores individual buildings for risk and groups them at several administrative scales. A weighted kernel density map shows where risk concentrates without drawing every building footprint.</p>
+              </div>
+            </article>
+            <article class="research-entry" id="CN114283231B">
+              <div><time datetime="2026">2026</time><span>CN114283231B</span></div>
+              <div>
+                <h3><a href="https://patents.google.com/patent/CN114283231B/en" target="_blank" rel="noopener">Method for Lightweight Construction and Rendering of BIM Models through Level of Detail for Web-Based Visualization <span aria-hidden="true">↗</span></a></h3>
+                <p>The method organizes building components by viewing distance and compresses each level of detail into binary data. The browser uses projected screen error to decide when finer geometry would make a visible difference.</p>
+              </div>
+            </article>
+            <article class="research-entry" id="CN115270237B">
+              <div><time datetime="2025">2025</time><span>CN115270237B</span></div>
+              <div>
+                <h3><a href="https://patents.google.com/patent/CN115270237B/en" target="_blank" rel="noopener">Method, System, and Storage Medium for Generating Hierarchical Level-of-Detail Models Based on Semantic Segmentation of BIM Components <span aria-hidden="true">↗</span></a></h3>
+                <p>The method groups building components by what they represent and generates four levels of detail. The two coarsest levels omit textures so viewers can see the building’s structure with less rendering work.</p>
+              </div>
+            </article>
           </section>
         </div>
       </div>
@@ -155,8 +239,8 @@
       <article class="case-study page-width" id="camsa" hidden>
         <header>
           <a class="back-link" href="projects.html#project-camsa">← All projects</a>
-          <p class="project-type">NIH-Funded Research · <time datetime="2024">2024</time></p>
-          <h1>CAMSA</h1>
+          <p class="project-type">NIH-Funded Research Project · <time datetime="2024">2024</time></p>
+          <h1>Cancer Analytics and Maps for Small Areas</h1>
         </header>
         <div class="project-story">
           <p class="role"><strong>Role</strong> · Web GIS Developer &amp; UX Researcher</p>
@@ -199,7 +283,7 @@
           <p class="role"><strong>Role</strong> · Geovisualization Designer &amp; Developer</p>
           <p>Private well users are responsible for maintaining their water quality. Their socioeconomic circumstances can influence their ability to do so. Where in Iowa do elevated nitrate concentrations overlap with social vulnerability and higher colorectal cancer risk?</p>
           <div class="visualizations">
-          <h2>Five visualizations</h2>
+          <h2 id="iowa-maps">Five visualizations</h2>
           <ol>
             <li>
               <a href="https://observablehq.com/d/76e97524249da287" target="_blank" rel="noopener">Private well nitrate concentrations, 2004&ndash;2008 <span aria-hidden="true">&#8599;</span></a>
@@ -235,7 +319,7 @@
             <h2>Related conference presentations</h2>
             <ol>
               <li>Social Vulnerability and Exposure to Private Well Nitrate Contamination in Iowa<span class="credit">Iowa Water Conference, Iowa City, IA &middot; September 2024</span></li>
-              <li>Social Vulnerability and Health Impact of Well Nitrate Contamination Exposure in Iowa: An Interpretable Machine Learning Approach<span class="credit">CaGIS and UCGIS Symposium, Columbus, OH &middot; June 2024</span></li>
+              <li>Social Vulnerability and Health Impact of Well Nitrate Contamination Exposure in Iowa: An Interpretable Machine Learning Approach<span class="credit">CaGIS and UCGIS Symposium, Columbus, OH &middot; June 2024</span> <a href="https://cartogis.org/docs/conferences/CaGIS_UCGIS_2024/Research%20Paper/CAGIS-UCGIS-2024_paper_54.pdf" target="_blank" rel="noopener">Read paper (PDF)</a></li>
             </ol>
           </div>
         </div>
@@ -317,7 +401,7 @@
 
     <footer class="site-footer" id="contact">
       <div class="page-width footer-inner">
-        <p class="footer-name">Joyce<span aria-hidden="true">.</span></p>
+        <!-- <p class="footer-name">Jinyi Cai<span aria-hidden="true">.</span></p> -->
         <!-- TODO Contact -->
         <!-- <a href="mailto:EMAIL">EMAIL</a> -->
         <!-- <a href="tel:PHONE">PHONE</a> -->
